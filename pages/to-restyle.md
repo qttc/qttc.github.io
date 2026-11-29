@@ -28,7 +28,7 @@ _Geely Coolray 2026. Изображение с [официального сай�
 | **Geely Coolray** (второй рестайлинг) | с весны 2026 | BHE15-AFZ, 147 л. с., робот 7DCT |
 | **Belgee X50** (новый, атмосферный) | 2026 | BHE15-AFD, 122 л. с., без турбины, автомат 6AT |
 
-Тот же атмосферный мотор BHE15-AFD стоит на китайском Binyue 2025–2026 в старом кузове (параллельный импорт под именем Coolray), но с вариатором CVT; российского руководства для него нет, поэтому данные этой страницы к нему не проверены.
+Тот же атмосферный мотор BHE15-AFD стоит на китайском Binyue 2025–2026 в старом кузове (для ЕАЭС — Geely Coolray Super Edition), но с вариатором CVT; российского руководства для него нет, поэтому данные этой страницы к нему не проверены.
 
 У всех машин из таблицы **4 цилиндра**. Если у вас **3-цилиндровый мотор** JLH-3G15TD и экран магнитолы 10,25″ — это дорестайлинговый Coolray 2020–2023 или Belgee X50 в старом кузове: для него [масло и жидкости](/pages/oil/) и [регламент ТО](/pages/to/) на отдельных страницах. Как отличить версии по фонарям и салону — [Версии машины](/pages/versions/#как-отличить-дорестайлинг-от-рестайлинга).
 
@@ -170,7 +170,7 @@ _[К оглавлению](#оглавление)_
 
 **Источники**
 
-- Китайский Binyue 2025 «超能版» (1,5 без турбины, BHE15-AFD, 126 л. с., CVT или 5MT): [Autohome](https://chejiahao.autohome.com.cn/info/15868620), [Sohu](https://db.m.auto.sohu.com/model_5626/a/793500192_121924536), [Tencent](https://news.qq.com/rain/a/20240723A04JZU00), [Dongchedi — параметры](https://www.dongchedi.com/auto/params-carIds-x-2975), [ZOL — параметры](https://detail.zol.com.cn/2085/2084600/param.shtml); продажа в РФ под именем Coolray — [DSS Group](https://dss-g.com/all-news/articles/geely-do-160-l-s-nedorogoe-avto-dlya-importa-s-minimalnym-nalogom/), [Westmotors](https://westmotors.ru/catalog-avto-china/geely/coolray).
+- Китайский Binyue 2025 «超能版» (1,5 без турбины, 93 кВт / 126 л. с., 152 Н·м, CVT или механика, 4330 × 1800 × 1609 мм, в Китае с июля 2024): [Autohome](https://chejiahao.autohome.com.cn/info/15868620), [Sohu](https://db.m.auto.sohu.com/model_5626/a/793500192_121924536), [Tencent](https://news.qq.com/rain/a/20240723A04JZU00), [ZOL — параметры, код мотора BHE15-AFD](https://detail.zol.com.cn/2085/2084600/param.shtml); сертификация в ЕАЭС как Geely Coolray Super Edition — [DSS Group, 25.03.2026](https://dss-g.com/all-news/articles/geely-do-160-l-s-nedorogoe-avto-dlya-importa-s-minimalnym-nalogom/).
 - Руководства по эксплуатации, таблица жидкостей: [Coolray 2023](https://cdn.perxis.ru/originals/d1elmp8beucc73er1hd0/original), стр. 231; [Coolray 2026](https://cdn.perxis.ru/originals/d8fd7tobeucc73ceqlf0/original), стр. 207; [Belgee X50+](https://cdn.perxis.ru/originals/d8632e8beucc73ceoa10/original), стр. 180; [Belgee X50 2026](https://cdn.perxis.ru/originals/db2g9t8beucc73boua9g/original), стр. 120.
 - Руководство Coolray 2023: проверка уровня и расход масла — стр. 210, холодный пуск — стр. 203–204, тормозная жидкость — стр. 215–216. Руководство Coolray 2026: уровень масла — стр. 190–191, омыватель — стр. 193. Руководство Belgee X50 2026: антифриз — стр. 120.
 - Карты технического обслуживания: [Geely](https://cdn.perxis.ru/originals/da45sm8beucc7399alvg/original) (Coolray SX11-A5 — стр. 1–2, SX11-A3 — стр. 18); [Belgee](https://cdn.perxis.ru/originals/d76hiugbeucc73cefk60/original) (X50+ — стр. 4).
