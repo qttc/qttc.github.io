@@ -104,12 +104,12 @@ Binyue (缤越) — китайское название этой же линей
 | Binyue | 2018 | дорестайлинговый Coolray / Belgee X50 — машина этого сайта |
 | Binyue Cool | 2022 | рестайлинговый Geely Coolray, в России с октября 2023 |
 | Binyue L | конец 2024 | второе обновление; на нём основаны Belgee X50+, Coolray 2026 и новый Proton X50 |
-| Binyue 2025 «超能版» | июль 2024 | старый кузов Binyue (длина 4330 мм), но мотор 1,5 без турбины BHE15-AFD (126 л. с.) и вариатор CVT или механика; по данным импортёра, проходит сертификацию в ЕАЭС как Geely Coolray Super Edition |
+| Binyue «超能版» (2025–2027 модельные годы) | июль 2024 | старый кузов Binyue (длина 4330 мм), но мотор 1,5 без турбины BHE15-AFD (126 л. с.) и вариатор CVT или 5-ступенчатая механика; по данным импортёра, проходит сертификацию в ЕАЭС как Geely Coolray Super Edition |
 
 Что важно владельцу китайской машины:
 
 - **Мультимедиа другая** — китайская, со своим интерфейсом. Прошивка Community, приложения и CarPlay с этого сайта рассчитаны на экспортное ГУ на Android 4.3 и для неё не годятся. Русификацию китайских ГУ делают отдельными пакетами — [пример для Binyue L на Drive2](https://www.drive2.ru/l/716869212877886712/); о регистрации китайских ГУ — в [проблемах и решениях](/pages/problems/#регистрация-китайских-гу).
-- **Двигатель зависит от версии.** У дорестайлингового Binyue бывает тот же трёхцилиндровый 1,5 л, что у наших машин, но бывали и 1,4 л; Binyue Cool и Binyue L идут с четырёхцилиндровым 1,5 л — объёмы масла и расходники у него другие. Binyue 2025–2026 в старом кузове — с атмосферным 1,5 и вариатором ([какие коробки бывают](/pages/dct/#какие-коробки-бывают-на-coolray-и-belgee-x50)).
+- **Двигатель зависит от версии.** У дорестайлингового Binyue бывает тот же трёхцилиндровый 1,5 л, что у наших машин, но бывали и 1,4 л; Binyue Cool и Binyue L идут с четырёхцилиндровым 1,5 л — объёмы масла и расходники у него другие. Binyue «超能版» в старом кузове — с атмосферным 1,5, вариатором или 5-ступенчатой механикой ([какие коробки бывают](/pages/dct/#какие-коробки-бывают-на-coolray-и-belgee-x50)).
 - **GPS** у китайских машин стоит в блоке T-Box, а не в ГУ.
 - **Артикулы и предохранители** сверяйте по VIN и по схеме на крышке блока: китайская комплектация может отличаться.
 
@@ -139,6 +139,7 @@ _[К оглавлению](#оглавление)_
 **Источники**
 
 - Китайский Binyue 2025 «超能版» (1,5 без турбины, 93 кВт / 126 л. с., 152 Н·м, CVT или механика, 4330 × 1800 × 1609 мм, в Китае с июля 2024): [Autohome](https://chejiahao.autohome.com.cn/info/15868620), [Sohu](https://db.m.auto.sohu.com/model_5626/a/793500192_121924536), [Tencent](https://news.qq.com/rain/a/20240723A04JZU00), [ZOL — параметры, код мотора BHE15-AFD](https://detail.zol.com.cn/2085/2084600/param.shtml); сертификация в ЕАЭС как Geely Coolray Super Edition — [DSS Group, 25.03.2026](https://dss-g.com/all-news/articles/geely-do-160-l-s-nedorogoe-avto-dlya-importa-s-minimalnym-nalogom/).
+- Модель 2027 года и коробки: 5-ступенчатая механика и вариатор, имитирующий 8 передач, в Китае с 27.10.2026 — [PCauto](https://www.pcauto.com.cn/nation/5189/51899595.html), [Sina](https://auto.sina.com.cn/newcar/x/2026-10-27/detail-iniwsfqr4523765.shtml), [Sohu](https://www.sohu.com/a/1093350054_430526), [сайт Geely Binyue](https://binyue.geely.com/bycn).
 - Руководство по эксплуатации Geely Coolray: версия мотора на 177 л. с. — стр. 265; VIN и табличка с данными — стр. 17–18.
 - Статьи о моделях: [Колёса.ру о Belgee X50](https://www.kolesa.ru/news/belorusskiy-belgee-x50-prishel-v-rf-a-originalnyy-geely-coolray-gotovitsya-k-restaylingu); [Колёса.ру о рестайлинге](https://www.kolesa.ru/news/obnovlennyy-krossover-geely-coolray-vyshel-na-rossiyskiy-rynok-chetyre-versii-drugaya-tekhnika); [«За рулём», тест Coolray 2023](https://www.zr.ru/content/articles/950389-geely-coolray-2023-test-za-rulem/); [Авто.ру, тест X50+](https://auto.ru/mag/article/plyus-odin-pervyy-test-belgee-x50-kotoryy-izmenilsya-pochti-polnostyu/); [Авто.ру о Coolray 2026](https://auto.ru/mag/article/geely-coolray-posle-obnovleniya-pervyy-test-v-tryoh-faktah/) — в том числе отличия от X50+; [Колёса.ру об атмосферном Belgee X50](https://www.kolesa.ru/news/popolnenie-v-rossiiskoi-lineike-u-krossovera-belgee-x50-poiavitsia-versiia-s-novoi-texnikoi).
 - Новое ГУ на Android 9 у Belgee X50 с 2024 года: [mark99](https://blog.mark99.ru/lunarisapp-dlya-belgee-x50-na-novom-gu/), [Хабр](https://habr.com/en/articles/930138).

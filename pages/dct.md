@@ -48,7 +48,7 @@ _[К оглавлению](#оглавление)_
 | Coolray рестайлинг (2023–2025) | 1,5 турбо, 4 цилиндра, BHE15-AFZ (147 л. с.) или BHE15-EFZ (128 кВт / 290 Н·м); робот 7DCT | Shell Spirax High Perf HDCTF: 3,3 л с заменой фильтра коробки, 2,7 л без |
 | Belgee X50+, Coolray 2026 | 1,5 турбо, 4 цилиндра, BHE15-AFZ (147 л. с.); робот 7DCT | в руководстве не указано |
 | Belgee X50 атмосферный (2026) | 1,5 без турбины, 4 цилиндра, BHE15-AFD (122 л. с.); **6AT** — 6-ступенчатый автомат с гидро&shy;трансформатором | в руководстве не указано |
-| Китайский Binyue 2025–2026 (Coolray Super Edition) | 1,5 без турбины, 4 цилиндра, BHE15-AFD (126 л. с.); **вариатор CVT** (в Китае есть и механика) | данных нет |
+| Китайский Binyue 2025–2026 (Coolray Super Edition) | 1,5 без турбины, 4 цилиндра, BHE15-AFD (126 л. с.); **вариатор CVT**, имитирует 8 передач, или 5-ступенчатая механика | данных нет |
 
 - **Механики** в России и Беларуси не было: по данным прессы, робот стоял «во всех модификациях», а во всех руководствах для этих рынков указаны только 7DCT или 6AT.
 - **Мотор 1.4** у нас тоже не продавался. 1,4-литровый турбомотор (141 л. с.) ставили только на китайский Geely Binyue в 2020–2023 годах — с 6-ступенчатой механикой или 6-ступенчатым роботом.
@@ -220,6 +220,7 @@ _[К оглавлению](#оглавление)_
 **Источники**
 
 - Китайский Binyue 2025 «超能版» (1,5 без турбины, 93 кВт / 126 л. с., 152 Н·м, CVT или механика, 4330 × 1800 × 1609 мм, в Китае с июля 2024): [Autohome](https://chejiahao.autohome.com.cn/info/15868620), [Sohu](https://db.m.auto.sohu.com/model_5626/a/793500192_121924536), [Tencent](https://news.qq.com/rain/a/20240723A04JZU00), [ZOL — параметры, код мотора BHE15-AFD](https://detail.zol.com.cn/2085/2084600/param.shtml); сертификация в ЕАЭС как Geely Coolray Super Edition — [DSS Group, 25.03.2026](https://dss-g.com/all-news/articles/geely-do-160-l-s-nedorogoe-avto-dlya-importa-s-minimalnym-nalogom/).
+- Модель 2027 года и коробки: 5-ступенчатая механика и вариатор, имитирующий 8 передач, в Китае с 27.10.2026 — [PCauto](https://www.pcauto.com.cn/nation/5189/51899595.html), [Sina](https://auto.sina.com.cn/newcar/x/2026-10-27/detail-iniwsfqr4523765.shtml), [Sohu](https://www.sohu.com/a/1093350054_430526), [сайт Geely Binyue](https://binyue.geely.com/bycn).
 - Руководства по эксплуатации, моторы, коробки и жидкости: [Coolray 2023](https://cdn.perxis.ru/originals/d1elmp8beucc73er1hd0/original), стр. 227–228, 231 (в том числе Shell Spirax High Perf HDCTF, 3,3 и 2,7 л); [Belgee X50+](https://cdn.perxis.ru/originals/d8632e8beucc73ceoa10/original), стр. 178–180; [Coolray 2026](https://cdn.perxis.ru/originals/d8fd7tobeucc73ceqlf0/original), стр. 205–206; [Belgee X50 2026](https://cdn.perxis.ru/originals/db2g9t8beucc73boua9g/original), стр. 118–120.
 - Руководство по эксплуатации дорестайлингового Coolray: режимы — стр. 167–172; что запрещает руководство — стр. 162, 170–171, 228; ручник и AUTO HOLD — стр. 174–180; буксировка — стр. 208–209.
 - Service Manual Geely Coolray 2019: тип и устройство коробки — раздел 3.1.
