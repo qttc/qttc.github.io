@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://qttc.github.io/sitemap.xml
+Sitemap: https://qttc.github.io/sitemap-pages.xml
