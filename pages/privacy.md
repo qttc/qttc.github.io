@@ -38,7 +38,6 @@ Coolray X50 Wiki — справочник для владельцев Geely Cool
   <button type="button" class="consent-btn" data-consent-reset="yes">Разрешить статистику</button>
 </p>
 
-Ещё можно удалить cookie в настройках браузера или поставить [блокировщик Яндекс Метрики](https://yandex.ru/support/metrica/ru/general/opt-out).
 
 ## Связь
 
