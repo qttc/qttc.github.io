@@ -1,4 +1,4 @@
-{% comment %}Яндекс Метрика грузится только после «Согласен». Выбор хранится в localStorage (ключ metrika-consent).{% endcomment %}
+{% comment %}Яндекс Метрика грузится только после «Разрешить»; карта кликов, переходы по ссылкам и Вебвизор выключены — так написано в /pages/privacy/. Выбор хранится в localStorage (ключ metrika-consent).{% endcomment %}
 <div class="consent" id="consent" role="region" aria-label="Сбор статистики" hidden>
   <button type="button" class="consent-close" data-consent="no" aria-label="Закрыть">&times;</button>
   <p>Помогите сделать сайт лучше — разрешите собирать статистику. <a href="{{ '/pages/privacy/' | relative_url }}">Подробнее</a></p>
@@ -17,7 +17,22 @@
     for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
     k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
     (window, document, "script", "https://mc.yandex.ru/metrika/tag.js?id=" + ID, "ym");
-    ym(ID, "init", { ssr: true, clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: false });
+    ym(ID, "init", { ssr: true, clickmap: false, trackLinks: false, accurateTrackBounce: true, webvisor: false });
+  }
+  // Отзыв согласия: стереть cookie и записи Метрики (_ym*, mdd), иначе id посетителя остаётся в браузере
+  function wipe() {
+    document.cookie.split(";").forEach(function (c) {
+      var n = c.split("=")[0].trim();
+      if (/^(_ym|mdd$)/.test(n)) {
+        ["", "; domain=" + location.hostname, "; domain=." + location.hostname].forEach(function (d) {
+          document.cookie = n + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + d;
+        });
+      }
+    });
+    try {
+      Object.keys(localStorage).forEach(function (k) { if (k.indexOf("_ym") === 0) localStorage.removeItem(k); });
+      Object.keys(sessionStorage).forEach(function (k) { if (k.indexOf("_ym") === 0) sessionStorage.removeItem(k); });
+    } catch (e) {}
   }
   var box = document.getElementById("consent"), v = get();
   if (v === "yes") load();
@@ -33,8 +48,11 @@
   document.querySelectorAll("[data-consent-reset]").forEach(function (b) {
     b.addEventListener("click", function () {
       set(b.dataset.consentReset);
+      if (b.dataset.consentReset === "no") wipe();
       location.reload();
     });
   });
+  var state = document.getElementById("consent-state");
+  if (state) state.textContent = v === "yes" ? "Сейчас статистика включена." : "Сейчас статистика выключена.";
 })();
 </script>
