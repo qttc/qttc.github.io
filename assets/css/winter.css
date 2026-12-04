@@ -59,8 +59,12 @@
 @keyframes snow-fall { to { transform: translateY(500px); } }
 @keyframes snow-fall-far { to { transform: translateY(350px); } }
 
-/* Снежинка у логотипа */
-.brand::after { content: " ❄"; color: var(--snow); font-weight: 400; }
+/* Снежинка над логотипом: absolute, чтобы не занимать ширину и не выдавливать меню */
+.brand { position: relative; }
+.brand::after {
+  content: "❄"; position: absolute; right: -.55em; top: -.55em;
+  font-size: .7em; font-weight: 400; color: var(--snow); pointer-events: none;
+}
 
 /* Кому мешает движение — снег без анимации не нужен */
 @media (prefers-reduced-motion: reduce) { .snow { display: none; } }

@@ -63,7 +63,7 @@ body {
   background: var(--bg);
   position: sticky; top: 0; z-index: 50;
 }
-.header-inner { display: flex; align-items: center; gap: 18px; min-height: 58px; }
+.header-inner { display: flex; align-items: center; gap: 14px; min-height: 58px; }
 .brand {
   font-size: 1.12rem; font-weight: 700; letter-spacing: -.01em;
   color: var(--ink); text-decoration: none; white-space: nowrap; flex: none;
@@ -76,7 +76,7 @@ body {
 }
 .site-nav::-webkit-scrollbar { display: none; }
 .site-nav a {
-  display: inline-block; padding: 7px 11px; border-radius: 8px;
+  display: inline-block; padding: 7px 10px; border-radius: 8px;
   color: var(--muted); text-decoration: none; font-size: .94rem; font-weight: 500;
   white-space: nowrap;
 }
