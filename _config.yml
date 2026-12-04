@@ -22,6 +22,9 @@ image: /assets/logo.png
 
 # Яндекс Метрика: грузится только после согласия посетителя (_includes/consent.html)
 metrika_id: 114272656
+
+# Зимнее оформление (снег, assets/css/winter.css). Выключить — false.
+winter: true
 social:
   name: Coolray X50 Wiki
   links:

@@ -1,0 +1,67 @@
+/* Зимнее оформление. Включается флагом winter: true в _config.yml.
+   Снег — чистый CSS (радиальные градиенты), без скриптов и внешних запросов. */
+:root { --snow: #8fb6dc; }
+@media (prefers-color-scheme: dark) { :root { --snow: #ffffff; } }
+
+.snow { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 40; }
+.snow::before, .snow::after {
+  content: ""; position: absolute; left: 0; right: 0; will-change: transform;
+  background-repeat: repeat;
+}
+/* Ближний слой: крупные хлопья, быстрее. Период анимации = высота плитки — шов не виден. */
+.snow::before {
+  top: -500px; height: calc(100% + 500px);
+  background-size: 500px 500px;
+  background-image:
+    radial-gradient(circle 3.0px at 77px 202px, var(--snow) 95%, transparent),
+    radial-gradient(circle 3.5px at 37px 420px, var(--snow) 95%, transparent),
+    radial-gradient(circle 3.3px at 187px 298px, var(--snow) 95%, transparent),
+    radial-gradient(circle 2.6px at 259px 109px, var(--snow) 95%, transparent),
+    radial-gradient(circle 2.6px at 222px 214px, var(--snow) 95%, transparent),
+    radial-gradient(circle 2.6px at 46px 282px, var(--snow) 95%, transparent),
+    radial-gradient(circle 3.1px at 423px 289px, var(--snow) 95%, transparent),
+    radial-gradient(circle 2.7px at 114px 322px, var(--snow) 95%, transparent),
+    radial-gradient(circle 3.4px at 485px 31px, var(--snow) 95%, transparent),
+    radial-gradient(circle 3.4px at 203px 25px, var(--snow) 95%, transparent),
+    radial-gradient(circle 4.0px at 23px 285px, var(--snow) 95%, transparent),
+    radial-gradient(circle 3.8px at 148px 214px, var(--snow) 95%, transparent),
+    radial-gradient(circle 2.7px at 60px 292px, var(--snow) 95%, transparent),
+    radial-gradient(circle 3.0px at 417px 349px, var(--snow) 95%, transparent);
+  animation: snow-fall 14s linear infinite;
+  opacity: .8;
+}
+/* Дальний слой: мелкие хлопья, медленнее. */
+.snow::after {
+  top: -350px; height: calc(100% + 350px);
+  background-size: 350px 350px;
+  background-image:
+    radial-gradient(circle 1.3px at 297px 292px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.7px at 190px 49px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.6px at 32px 288px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.2px at 105px 254px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.7px at 218px 160px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.6px at 232px 185px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.4px at 92px 124px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.3px at 153px 268px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.6px at 175px 229px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.4px at 37px 60px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.6px at 84px 175px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.3px at 250px 215px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.2px at 342px 39px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.8px at 293px 160px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.5px at 179px 304px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.6px at 233px 35px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.9px at 138px 242px, var(--snow) 95%, transparent),
+    radial-gradient(circle 1.8px at 33px 31px, var(--snow) 95%, transparent);
+  animation: snow-fall-far 20s linear infinite;
+  opacity: .6;
+}
+@keyframes snow-fall { to { transform: translateY(500px); } }
+@keyframes snow-fall-far { to { transform: translateY(350px); } }
+
+/* Снежинка у логотипа */
+.brand::after { content: " ❄"; color: var(--snow); font-weight: 400; }
+
+/* Кому мешает движение — снег без анимации не нужен */
+@media (prefers-reduced-motion: reduce) { .snow { display: none; } }
+@media print { .snow { display: none; } }

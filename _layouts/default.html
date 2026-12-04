@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {% if site.winter %}<link rel="stylesheet" href="{{ '/assets/css/winter.css' | relative_url }}?v={{ site.time | date: '%s' }}">{% endif %}
   {% include head-custom.html %}
 </head>
 <body>
+  {% if site.winter %}<div class="snow" aria-hidden="true"></div>{% endif %}
   <a class="skip-link" href="#content">К содержанию</a>
 
   <header class="site-header">
