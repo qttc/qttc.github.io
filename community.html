@@ -1,0 +1,19 @@
+---
+layout: null
+sitemap: false
+permalink: /community/
+---
+{%- comment -%}Старый адрес из закрепа в Telegram-чате: переадресация на /pages/community/ (GitHub Pages не умеет 301 — meta refresh Google считает переадресацией).{%- endcomment -%}
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Прошивка Community — переадресация</title>
+  <link rel="canonical" href="{{ '/pages/community/' | absolute_url }}">
+  <meta http-equiv="refresh" content="0; url={{ '/pages/community/' | relative_url }}">
+  <script>location.replace("{{ '/pages/community/' | relative_url }}" + location.hash)</script>
+</head>
+<body>
+  <p>Страница переехала: <a href="{{ '/pages/community/' | relative_url }}">инструкция по установке Community</a>.</p>
+</body>
+</html>

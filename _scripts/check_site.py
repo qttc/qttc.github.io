@@ -98,8 +98,8 @@ def check_sitemap(pages):
         loc = u.find('s:loc', ns).text
         seen[U.unquote(loc[len(BASE):])] = u.find('s:lastmod', ns) is not None
     for url in pages:
-        if url.startswith('/404'):
-            continue
+        if url.startswith('/404') or 'http-equiv="refresh"' in pages[url]:
+            continue  # 404 и переадресации (старые адреса) в sitemap не нужны
         if url not in seen:
             bad('NO SITEMAP', url)
         elif not seen[url]:
