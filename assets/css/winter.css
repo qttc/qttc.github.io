@@ -1,7 +1,7 @@
 /* Зимнее оформление. Включается флагом winter: true в _config.yml.
    Снег — чистый CSS (радиальные градиенты), без скриптов и внешних запросов. */
-:root { --snow: #8fb6dc; }
-@media (prefers-color-scheme: dark) { :root { --snow: #ffffff; } }
+:root { --snow: #8fb6dc; --flake: #4f86c6; }
+@media (prefers-color-scheme: dark) { :root { --snow: #ffffff; --flake: #dbe9f7; } }
 
 .snow { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 40; }
 .snow::before, .snow::after {
@@ -59,12 +59,14 @@
 @keyframes snow-fall { to { transform: translateY(500px); } }
 @keyframes snow-fall-far { to { transform: translateY(350px); } }
 
-/* Снежинка над логотипом: absolute, чтобы не занимать ширину и не выдавливать меню */
+/* Пара снежинок над логотипом: absolute — ширину не занимают.
+   \FE0E — текстовый вариант ❄, иначе iOS рисует цветной эмодзи. */
 .brand { position: relative; }
-.brand::after {
-  content: "❄"; position: absolute; right: -.55em; top: -.55em;
-  font-size: .7em; font-weight: 400; color: var(--snow); pointer-events: none;
+.brand::before, .brand::after {
+  position: absolute; pointer-events: none; color: var(--flake); font-weight: 400; line-height: 1;
 }
+.brand::before { content: "\2744\FE0E"; left: 2.1em; top: -.6em; font-size: .72em; transform: rotate(18deg); }
+.brand::after  { content: "\2744\FE0E\2003\2744\FE0E"; right: -1.1em; top: -.4em; font-size: .55em; }
 
 /* Кому мешает движение — снег без анимации не нужен */
 @media (prefers-reduced-motion: reduce) { .snow { display: none; } }
