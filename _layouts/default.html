@@ -13,7 +13,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}">Coolray X50&nbsp;<span>Wiki</span></a>
+      <a class="brand" href="{{ '/' | relative_url }}">Coolray X50&nbsp;<span>Wiki</span>{% if site.winter %}<b class="brand-snow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></b>{% endif %}</a>
       {% assign nav = "/,Главная|/pages/community/,Прошивки|/pages/apps/,Приложения|/pages/carlinkit/,CarPlay|/pages/parts/,Техничка|/pages/problems/,Проблемы" | split: "|" %}
       <nav class="site-nav" aria-label="Разделы">
         {% for item in nav %}

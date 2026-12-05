@@ -1,7 +1,7 @@
 /* Зимнее оформление. Включается флагом winter: true в _config.yml.
    Снег — чистый CSS (радиальные градиенты), без скриптов и внешних запросов. */
-:root { --snow: #8fb6dc; --flake: #4f86c6; }
-@media (prefers-color-scheme: dark) { :root { --snow: #ffffff; --flake: #dbe9f7; } }
+:root { --snow: #8fb6dc; --flake: #2f6fc0; }
+@media (prefers-color-scheme: dark) { :root { --snow: #ffffff; --flake: #8cc2f5; } }
 
 .snow { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 40; }
 .snow::before, .snow::after {
@@ -59,15 +59,32 @@
 @keyframes snow-fall { to { transform: translateY(500px); } }
 @keyframes snow-fall-far { to { transform: translateY(350px); } }
 
-/* Пара снежинок над логотипом: absolute — ширину не занимают.
+/* Снежинки падают на логотип, лежат на буквах и тают. Absolute — ширину не занимают.
    \FE0E — текстовый вариант ❄, иначе iOS рисует цветной эмодзи. */
 .brand { position: relative; }
-.brand::before, .brand::after {
-  position: absolute; pointer-events: none; color: var(--flake); font-weight: 400; line-height: 1;
+.brand .brand-snow { position: absolute; left: 0; right: 0; top: 0; height: 100%; pointer-events: none; font-weight: 400; color: var(--flake); }
+.brand-snow i {
+  position: absolute; top: .12em; line-height: 1; font-style: normal; opacity: 0;
+  animation: flake-land 8s ease-in infinite;
 }
-.brand::before { content: "\2744\FE0E"; left: 2.1em; top: -.6em; font-size: .72em; transform: rotate(18deg); }
-.brand::after  { content: "\2744\FE0E\2003\2744\FE0E"; right: -1.1em; top: -.4em; font-size: .55em; }
+.brand-snow i::before { content: "\2744\FE0E"; }
+.brand-snow i:nth-child(1) { left: 3%; font-size: 0.62em; animation-duration: 7.0s; animation-delay: 0s; }
+.brand-snow i:nth-child(2) { left: 14%; font-size: 0.32em; animation-duration: 8.5s; animation-delay: -3.2s; }
+.brand-snow i:nth-child(3) { left: 25%; font-size: 0.72em; animation-duration: 6.5s; animation-delay: -1.1s; }
+.brand-snow i:nth-child(4) { left: 37%; font-size: 0.4em; animation-duration: 9.0s; animation-delay: -5.5s; }
+.brand-snow i:nth-child(5) { left: 48%; font-size: 0.55em; animation-duration: 7.5s; animation-delay: -2.4s; }
+.brand-snow i:nth-child(6) { left: 59%; font-size: 0.3em; animation-duration: 8.0s; animation-delay: -6.3s; }
+.brand-snow i:nth-child(7) { left: 70%; font-size: 0.66em; animation-duration: 6.8s; animation-delay: -4.1s; }
+.brand-snow i:nth-child(8) { left: 81%; font-size: 0.36em; animation-duration: 9.5s; animation-delay: -0.6s; }
+.brand-snow i:nth-child(9) { left: 92%; font-size: 0.5em; animation-duration: 7.2s; animation-delay: -7.0s; }
+@keyframes flake-land {
+  0%   { transform: translateY(-1.6em) rotate(0deg); opacity: 0; }
+  8%   { opacity: 1; }
+  35%  { transform: translateY(0) rotate(120deg); opacity: 1; }
+  75%  { transform: translateY(0) rotate(120deg) scale(1); opacity: .95; }
+  100% { transform: translateY(.15em) rotate(120deg) scale(.2); opacity: 0; }
+}
 
 /* Кому мешает движение — снег без анимации не нужен */
-@media (prefers-reduced-motion: reduce) { .snow { display: none; } }
+@media (prefers-reduced-motion: reduce) { .snow { display: none; } .brand-snow i { animation: none; opacity: .9; } }
 @media print { .snow { display: none; } }
