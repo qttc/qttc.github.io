@@ -2,7 +2,7 @@
 title: "Лампы Geely Coolray / Belgee X50: ближний и дальний свет, поворотники, противотуманки"
 layout: page
 permalink: /pages/lamps/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 parent: /pages/parts/
 crumb: "Лампы"
 faq: true
@@ -123,6 +123,9 @@ _[К оглавлению](#оглавление)_
 ### <span class="faq-ico" aria-hidden="true">💧</span> Потеет фара — это брак?
 По руководствам Geely и Belgee временный конденсат после дождя или мойки — норма и уходит после работы фар. Если не уходит, обратитесь в сервис.
 
+### <span class="faq-ico" aria-hidden="true">↪️</span> Почему противотуманки загораются при повороте руля?
+Это функция «Освещение поворотов»: при включённом ближнем свете и скорости ниже 40 км/ч передняя противотуманка загорается со стороны, куда включён поворотник или повёрнут руль. По опыту владельцев, на задней передаче загораются обе. Штатно функция не отключается, кодировку для неё в чате не нашли. Кому мигание мешает, включают противотуманки постоянно вместе с ближним.
+
 _[К оглавлению](#оглавление)_
 
 ------
@@ -130,6 +133,7 @@ _[К оглавлению](#оглавление)_
 **Источники**
 
 - [Service Manual Geely Coolray 2019](/assets/pdf/Service_Manual_2019.pdf): таблица ламп — разд. 11.3.1.1, стр. 11-1612; «проводи домой» — разд. 11.3.2.3, стр. 11-1614; снятие фары, противотуманок, подсветки номера, плафона багажника и верхнего стоп-сигнала — разд. 11.3.8, стр. 11-1751…11-1765.
-- Руководства по эксплуатации, таблицы ламп: Coolray до рестайлинга, стр. 224 (совпадает с Service Manual); [Coolray 2023](https://cdn.perxis.ru/originals/d1elmp8beucc73er1hd0/original), стр. 198; [Belgee X50+](https://cdn.perxis.ru/originals/d8632e8beucc73ceoa10/original), стр. 160; [Coolray 2026](https://cdn.perxis.ru/originals/d8fd7tobeucc73ceqlf0/original), стр. 185; [нового Belgee X50](https://cdn.perxis.ru/originals/db2g9t8beucc73boua9g/original), стр. 97.
+- Руководства по эксплуатации, таблицы ламп: Coolray до рестайлинга, стр. 224 (совпадает с Service Manual), «Освещение поворотов» — стр. 69; [Coolray 2023](https://cdn.perxis.ru/originals/d1elmp8beucc73er1hd0/original), стр. 198; [Belgee X50+](https://cdn.perxis.ru/originals/d8632e8beucc73ceoa10/original), стр. 160; [Coolray 2026](https://cdn.perxis.ru/originals/d8fd7tobeucc73ceqlf0/original), стр. 185; [нового Belgee X50](https://cdn.perxis.ru/originals/db2g9t8beucc73boua9g/original), стр. 97.
+- Противотуманки при повороте, опыт владельцев в чате: [не отключается](https://t.me/CoolRay_Android_Develop/155457), [загораются и на задней передаче](https://t.me/CoolRay_Android_Develop/384751), [включают постоянно с ближним](https://t.me/CoolRay_Android_Develop/155500).
 
 [Все запчасти и каталоги](/pages/parts/) · [Вернуться на главную](/)

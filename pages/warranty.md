@@ -2,7 +2,7 @@
 title: "Гарантия Geely Coolray и Belgee X50: сроки, условия, что не покрывается"
 layout: page
 permalink: /pages/warranty/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 parent: /pages/to/
 crumb: "Гарантия"
 faq: true
@@ -137,7 +137,11 @@ _[К оглавлению](#оглавление)_
 
 В мае 2021 года по Coolray был сервисный бюллетень — растрескивание патрубка вентиляции топливного бака.
 
-Действующие кампании для своей машины проверяйте по VIN: [Geely](https://www.geely-motors.com/for-owners/technical-center/technical-campaigns/), [Belgee](https://belgee.ru/for-owners/technical-campaigns/). Дилер должен выполнять обязательные кампании на каждом ТО. По опыту владельцев, по VIN находились кампании по камерам, ЭРА-ГЛОНАСС, помпе, подогреву заднего дивана и электроприводу багажника.
+Действующие кампании для своей машины проверяйте по VIN: [Geely](https://www.geely-motors.com/for-owners/technical-center/technical-campaigns/), [Belgee](https://belgee.ru/for-owners/technical-campaigns/) и в [базе отзывных кампаний Росстандарта](https://easy.gost.ru/). Дилер должен выполнять обязательные кампании на каждом ТО. По опыту владельцев, по VIN находились кампании по камерам, ЭРА-ГЛОНАСС, помпе, подогреву заднего дивана и электроприводу багажника. Три кампании, которые чаще всего обсуждали в чате:
+
+- **Камеры** — в 2024–2025 годах дилеры меняли по отзывной переднюю камеру, заднюю — если есть жалобы. Кампания была не по всем VIN ([чат](https://t.me/CoolRay_Android_Develop/313706), [чат](https://t.me/CoolRay_Android_Develop/303222), [чат](https://t.me/CoolRay_Android_Develop/317645)).
+- **Топливный насос и топливные трубки** — бесплатная замена из-за возможной утечки у машин 2020–2021 годов, в 2023 году ([чат](https://t.me/CoolRay_Android_Develop/113491), [чат](https://t.me/CoolRay_Android_Develop/113498)).
+- **Прошивка блока климата** — дилеры обновляли по сервисной программе; после неё, по отзывам, стёкла потеют заметно меньше ([чат](https://t.me/CoolRay_Android_Develop/345296)).
 
 _[К оглавлению](#оглавление)_
 
@@ -170,6 +174,9 @@ _[К оглавлению](#оглавление)_
 ### <span class="faq-ico" aria-hidden="true">💿</span> Снимут ли с гарантии за прошивку Community?
 Автоматически — нет: по сервисной книжке дилер может ограничить гарантию, только если поломка связана с вмешательством в ПО. На практике перед гарантийным ремонтом ГУ или камер дилеры просят вернуть заводскую прошивку.
 
+### <span class="faq-ico" aria-hidden="true">📢</span> Как узнать, есть ли по моей машине отзывная кампания?
+Проверьте VIN на сайте [Geely](https://www.geely-motors.com/for-owners/technical-center/technical-campaigns/) или [Belgee](https://belgee.ru/for-owners/technical-campaigns/), в [базе Росстандарта](https://easy.gost.ru/) или спросите дилера: обязательные кампании должны выполнять на любом ТО бесплатно. По опыту владельцев, находились замена передней камеры, а у машин 2020–2021 годов — топливного насоса и трубок.
+
 ### <span class="faq-ico" aria-hidden="true">🇧🇾</span> Какая гарантия на Belgee X50 в Беларуси?
 По белорусской сервисной книжке СЗАО «БЕЛДЖИ» — 48 месяцев или 100 000 км на машину, двигатель и коробку; ЛКП, подвеска, турбина и ряд узлов — 36 месяцев или 60 000 км; аккумулятор — 12 месяцев или 20 000 км. ТО — только у официального дилера, перепробег не больше 500 км.
 
@@ -187,6 +194,8 @@ _[К оглавлению](#оглавление)_
 - [Закон о защите прав потребителей, ст. 18](https://legalacts.ru/doc/ZZPP/glava-ii/statja-18/) — кто отвечает за недостаток на гарантии.
 - Разборы юристов про ТО не у дилера: [Авто.ру](https://auto.ru/mag/article/prohodil-to-u-neoficialov-chto-budet-s-garantiey-otvechaet-yurist/), [«За рулём»](https://www.zr.ru/content/articles/946133-diler-khochet-snyat-avto-s-garan/), [Колёса.ру](https://www.kolesa.ru/article/chto-budet-esli-ne-obsluzhivatsya-u-ofitsialnogo-dilera-pri-pokupke-novoy-mashiny).
 - Сервисный бюллетень 2021 года по патрубку топливного бака: [Autonews](https://www.autonews.ru/news/60a25b889a79476110667fe4), [Drom](https://news.drom.ru/Geely-Coolray-83949.html).
+- [База отзывных кампаний Росстандарта](https://easy.gost.ru/) — поиск по VIN.
+- Отзывные по опыту владельцев: камеры — [передняя обязательно, задняя по жалобе](https://t.me/CoolRay_Android_Develop/313706), [ещё](https://t.me/CoolRay_Android_Develop/303222), [не по всем VIN](https://t.me/CoolRay_Android_Develop/317645); [топливный насос и трубки](https://t.me/CoolRay_Android_Develop/113491), [ещё](https://t.me/CoolRay_Android_Develop/113498); [прошивка климата](https://t.me/CoolRay_Android_Develop/345296).
 - Опыт владельцев в чате: прошивка Community и гарантийный ремонт ГУ — [обсуждение](https://t.me/CoolRay_Android_Develop/60762/447670), [ещё одно](https://t.me/CoolRay_Android_Develop/70989/462292); [вентилятор радиатора по гарантии](https://t.me/CoolRay_Android_Develop/71060/445489); [маховик по гарантии](https://t.me/CoolRay_Android_Develop/71060/444689).
 
 [ТО и расходники](/pages/to/) · [Проблемы и решения](/pages/problems/) · [Вернуться на главную](/)
