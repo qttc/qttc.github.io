@@ -2,7 +2,7 @@
 title: "Как вернуть заводскую прошивку ГУ Geely Coolray / Belgee X50: откат Community и сброс при бутлупе"
 layout: page
 permalink: /pages/rollback/
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-05
 parent: /pages/community/
 crumb: "Возврат к заводской прошивке"
 faq: true
@@ -44,18 +44,18 @@ _[К оглавлению](#оглавление)_
 
 ## Архивы полного отката
 
-Для полного отката нужен **только один архив** — «H… to stock.zip» вашей версии. Все архивы лежат [одним постом в чате](https://t.me/CoolRay_Android_Develop/76794/414422).
+Для полного отката нужен **только один архив** — «H… to stock.zip» вашей версии. Все архивы лежат [одним постом в чате](https://t.me/CoolRay_Android_Develop/76794/414414), ссылка на каждый — в таблице.
 
-| Версия ГУ | Архив | Размер |
+| Версия ГУ | Архив (ссылка на чат) | Размер |
 | --- | --- | --- |
-| H30.00071 | H30.00071 to stock.zip | 72,9 МБ |
-| H30.00096 | H30.00096 to stock.zip | 69,2 МБ |
-| H30.00108 | H30.00108 to stock.zip | 75,1 МБ |
-| H40.00022 | H40.00022 to stock.zip | 70,6 МБ |
-| H50.00009 | H50.00009 to stock.zip | 71,4 МБ |
-| H50.00020 | H50.00020 to stock.zip | 70,6 МБ |
-| H50.00022 | H50.00022 to stock.zip | 70,6 МБ |
-| H50.00032 | H50.00032 to stock.zip | 70,6 МБ |
+| H30.00071 | [H30.00071 to stock.zip](https://t.me/CoolRay_Android_Develop/76794/414414) | 72,9 МБ |
+| H30.00096 | [H30.00096 to stock.zip](https://t.me/CoolRay_Android_Develop/76794/414415) | 69,2 МБ |
+| H30.00108 | [H30.00108 to stock.zip](https://t.me/CoolRay_Android_Develop/76794/414416) | 75,1 МБ |
+| H40.00022 | [H40.00022 to stock.zip](https://t.me/CoolRay_Android_Develop/76794/414417) | 70,6 МБ |
+| H50.00009 | [H50.00009 to stock.zip](https://t.me/CoolRay_Android_Develop/76794/414418) | 71,4 МБ |
+| H50.00020 | [H50.00020 to stock.zip](https://t.me/CoolRay_Android_Develop/76794/414419) | 70,6 МБ |
+| H50.00022 | [H50.00022 to stock.zip](https://t.me/CoolRay_Android_Develop/76794/414420) | 70,6 МБ |
+| H50.00032 | [H50.00032 to stock.zip](https://t.me/CoolRay_Android_Develop/76794/414421) | 70,6 МБ |
 
 💡 Нет вашей версии — спросите в боте или в [чате](https://t.me/CoolRay_Android_Develop).
 
