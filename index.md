@@ -2,7 +2,7 @@
 title: "Geely Coolray / Belgee X50 Wiki — прошивки, CarPlay, ТО и запчасти"
 layout: page
 permalink: /
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-07
 description: "Всё для владельцев Geely Coolray / Belgee X50 (в Китае — Geely Binyue): где скачать прошивки и как сделать откат, приложения для головного устройства, CarPlay/Carlinkit, каталоги запчастей и инструкции по типовым проблемам."
 image: /assets/logo.png
 ---
@@ -50,6 +50,7 @@ image: /assets/logo.png
 - 🔹 [Coolray зимой](/pages/winter/) — прогрев, печка, подогревы, не заводится в мороз, примёрз лючок
 - 🔹 [Проблемы и решения](/pages/problems/) — типовые неисправности и что делать
   - [Значки на приборной панели](/pages/warning-lights/) — что означает каждая лампа
+- 🔹 [Поддержать проект](/pages/support/) — на чашку кофе и развитие сайта
 
 
 

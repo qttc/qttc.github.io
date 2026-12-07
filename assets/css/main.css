@@ -216,3 +216,54 @@ pre code { background: none; padding: 0; }
 /* --- Сводная таблица вверху страницы --- */
 .content table.summary { border-left: 3px solid var(--accent); }
 .content table.summary td:first-child { white-space: nowrap; }
+
+/* --- Поддержать проект --- */
+.support-strip {
+  margin: 2.4em 0 0; padding: .8em 1em; text-align: center;
+  background: var(--callout); border-radius: var(--radius);
+}
+.support-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 1.4em 0 .8em; }
+.support-btn {
+  flex: 1 1 180px; min-width: 0; display: flex; align-items: center; gap: 10px;
+  padding: 10px 12px; border: 0; border-radius: 14px; cursor: pointer;
+  font: inherit; font-weight: 650; text-align: left; line-height: 1.25;
+  color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.12);
+  transition: transform .15s, box-shadow .15s;
+}
+.support-btn:hover { color: #fff; text-decoration: none; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,.18); }
+.support-btn small { display: block; font-weight: 400; font-size: .82rem; opacity: .9; }
+.support-yoo   { background: linear-gradient(135deg, #8b3ffd, #6a1fe0); }
+.support-tbank { background: linear-gradient(135deg, #ffe14d, #ffd21f); color: #1a1a1a; }
+.support-tbank:hover { color: #1a1a1a; }
+.support-walt  { background: linear-gradient(135deg, #2aabee, #0088cc); }
+.coin {
+  flex: 0 0 auto; width: 42px; height: 42px; border-radius: 50%;
+  display: grid; place-items: center; font-size: 1.35rem; font-weight: 800; color: #7a5200;
+  background: radial-gradient(circle at 35% 30%, #fff6c2, #f7c948 55%, #d99a12);
+  box-shadow: inset 0 0 0 3px rgba(255,255,255,.45), inset 0 -3px 0 rgba(0,0,0,.15), 0 2px 4px rgba(0,0,0,.25);
+}
+.support-btn:hover .coin { animation: coin-flip .6s ease; }
+@keyframes coin-flip { 50% { transform: rotateY(180deg); } }
+@media (prefers-reduced-motion: reduce) { .support-btn, .support-btn:hover .coin { transition: none; animation: none; } }
+.support-notes { color: var(--muted); font-size: .9rem; }
+.support-wallet { margin: 0 0 .8em; }
+
+.support-qr { display: block; margin: .4em 0 .3em; background: #fff; padding: 6px; }
+
+/* Подарок под логотипом → /pages/support/ */
+.brand-box { display: flex; flex-direction: column; flex: none; line-height: 1.2; }
+.gift-link { font-size: .78rem; color: var(--muted); white-space: nowrap; }
+.gift-link:hover { color: var(--accent); text-decoration: none; }
+.gift { display: inline-block; animation: gift-wiggle 4s ease-in-out infinite; transform-origin: 50% 80%; }
+.gift-link:hover .gift { animation: gift-spin .8s ease-in-out; }
+@keyframes gift-wiggle {
+  0%, 70%, 100% { transform: none; }
+  74% { transform: translateY(-3px) rotate(-14deg); }
+  78% { transform: translateY(-3px) rotate(12deg); }
+  82% { transform: translateY(-1px) rotate(-8deg); }
+  86% { transform: rotate(5deg); }
+  90% { transform: none; }
+}
+@keyframes gift-spin { to { transform: rotateY(360deg); } }
+@media (prefers-reduced-motion: reduce) { .gift { animation: none !important; } }
+.support-qr-cap { color: var(--muted); font-size: .85rem; margin: 0; }

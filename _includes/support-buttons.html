@@ -1,0 +1,29 @@
+{% comment %}Ссылки на сборы — в _config.yml, раздел support; пустая ссылка — кнопка не выводится{% endcomment %}
+{% assign s = site.support %}
+<div class="support-buttons">
+  {% if s.yoomoney %}<a class="support-btn support-yoo" href="{{ s.yoomoney }}" target="_blank" rel="noopener">
+    <span class="coin" aria-hidden="true">₽</span><span>ЮMoney<small>картой любого банка</small></span></a>{% endif %}
+  {% if s.tbank %}<a class="support-btn support-tbank" href="{{ s.tbank }}" target="_blank" rel="noopener">
+    <span class="coin" aria-hidden="true">₽</span><span>Т-Банк<small>с любой карты</small></span></a>{% endif %}
+  {% if s.wallet %}<button type="button" class="support-btn support-walt" data-copy="{{ s.wallet }}">
+    <span class="coin" aria-hidden="true">₮</span><span>Telegram @walt<small class="walt-hint">{{ s.wallet_coin | default: "USDT (TON)" }} · копировать адрес</small></span></button>{% endif %}
+</div>
+<ul class="support-notes">
+  {% if s.yoomoney %}<li>ЮMoney удерживает из перевода 3% при оплате картой.</li>{% endif %}
+  {% if s.tbank %}<li>Т-Банк комиссию не берёт; банк, с карты которого вы переводите, может взять свою.</li>{% endif %}
+  {% if s.wallet %}<li>На адрес @walt отправляйте только USDT в сети TON: перевод из другой сети потеряется.</li>{% endif %}
+</ul>
+{% if s.wallet %}
+{% if s.wallet_qr %}<div class="support-wallet">
+  <p class="support-qr-cap">Наведите камеру из @walt или другого TON-кошелька — только USDT в сети TON</p>
+  <img class="support-qr" src="{{ s.wallet_qr | relative_url }}" alt="QR-код кошелька в Telegram" width="180" height="180">
+</div>{% endif %}
+<script>
+document.querySelector(".support-walt").addEventListener("click", function () {
+  var h = this.querySelector(".walt-hint"), t = h.textContent;
+  navigator.clipboard.writeText(this.dataset.copy).then(function () {
+    h.textContent = "Адрес скопирован ✓"; setTimeout(function () { h.textContent = t; }, 2500);
+  });
+});
+</script>
+{% endif %}

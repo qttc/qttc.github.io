@@ -13,7 +13,10 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}">Coolray X50&nbsp;<span>Wiki</span>{% if site.winter %}<b class="brand-snow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></b>{% endif %}</a>
+      <div class="brand-box">
+        <a class="brand" href="{{ '/' | relative_url }}">Coolray X50&nbsp;<span>Wiki</span>{% if site.winter %}<b class="brand-snow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></b>{% endif %}</a>
+        <a class="gift-link" href="{{ '/pages/support/' | relative_url }}"><span class="gift" aria-hidden="true">🎁</span> Поддержать проект</a>
+      </div>
       {% assign nav = "/,Главная|/pages/community/,Прошивки|/pages/apps/,Приложения|/pages/carlinkit/,CarPlay|/pages/parts/,Техничка|/pages/problems/,Проблемы" | split: "|" %}
       <nav class="site-nav" aria-label="Разделы">
         {% for item in nav %}
@@ -29,6 +32,7 @@
   <main id="content" class="container content">
     {% if page.url != "/" %}{% include breadcrumbs.html nav=nav %}{% endif %}
     {{ content }}
+    {% if page.url != "/" and page.url != "/pages/support/" and page.url != "/pages/privacy/" and page.sitemap != false %}<aside class="support-strip"><a href="{{ '/pages/support/' | relative_url }}">☕ Сайт помог? Поддержите проект</a></aside>{% endif %}
     {% if page.faq %}{% include faq-jsonld.html html=content %}{% endif %}
     {% if page.url != "/" and page.sitemap != false %}{% include article-jsonld.html %}{% endif %}
   </main>
@@ -36,7 +40,7 @@
   <footer class="site-footer">
     <div class="container">
       <p>Coolray X50 Wiki — материалы владельцев Geely Coolray / Belgee X50.</p>
-      <p><a href="https://t.me/CoolRay_Android_Develop">Telegram-сообщество</a> · <a href="{{ '/pages/privacy/' | relative_url }}">Политика конфиденциальности</a></p>
+      <p><a href="https://t.me/CoolRay_Android_Develop">Telegram-сообщество</a> · <a href="{{ '/pages/support/' | relative_url }}">Поддержать проект</a> · <a href="{{ '/pages/privacy/' | relative_url }}">Политика конфиденциальности</a></p>
     </div>
   </footer>
   {% if site.metrika_id %}{% include consent.html %}{% endif %}

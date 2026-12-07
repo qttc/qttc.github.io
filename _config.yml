@@ -23,6 +23,14 @@ image: /assets/logo.png
 # Яндекс Метрика: грузится только после согласия посетителя (_includes/consent.html)
 metrika_id: 114272656
 
+# Пожертвования (/pages/support/, _includes/support-buttons.html). Пустое значение — кнопка скрыта.
+support:
+  yoomoney: "https://yoomoney.ru/fundraise/1M11MC3CUOG.261207"   # сбор ЮMoney
+  tbank: ""      # ссылка на сбор Т-Банка
+  wallet: "UQCDEkpz_N5wjC2AqAZh6RME--t53_djCDLBT4MMQIyON3Ag"     # адрес кошелька в Telegram (@walt)
+  wallet_qr: "/assets/support/wallet-qr.svg"   # картинка QR, например /assets/support/wallet-qr.png
+  wallet_coin: "USDT (TON)"
+
 # Зимнее оформление (снег, assets/css/winter.css). Выключить — false.
 winter: true
 social:
