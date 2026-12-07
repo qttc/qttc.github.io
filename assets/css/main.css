@@ -267,3 +267,8 @@ pre code { background: none; padding: 0; }
 @keyframes gift-spin { to { transform: rotateY(360deg); } }
 @media (prefers-reduced-motion: reduce) { .gift { animation: none !important; } }
 .support-qr-cap { color: var(--muted); font-size: .85rem; margin: 0; }
+@media (max-width: 620px) {
+  /* на телефоне подарок справа от логотипа, а не отдельной строкой */
+  .brand-box { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; min-width: 0; gap: 10px; }
+  .gift-link { font-size: .85rem; padding: 4px 10px; border-radius: 999px; background: var(--callout); color: var(--accent); }
+}
