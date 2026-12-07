@@ -23,7 +23,7 @@ image: /assets/logo.png
 # Яндекс Метрика: грузится только после согласия посетителя (_includes/consent.html)
 metrika_id: 114272656
 
-# Пожертвования (/pages/support/, _includes/support-buttons.html). Пустое значение — кнопка скрыта.
+# Пожертвования (/pages/support/, _includes/support-buttons.html). Пустая строка — кнопка скрыта.
 support:
   yoomoney: "https://yoomoney.ru/fundraise/1M11MC3CUOG.261207"   # сбор ЮMoney
   tbank: ""      # ссылка на сбор Т-Банка

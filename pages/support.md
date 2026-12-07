@@ -4,7 +4,7 @@ layout: page
 permalink: /pages/support/
 last_modified_at: 2026-12-07
 crumb: "Поддержать проект"
-description: "Как поддержать Coolray X50 Wiki: добровольное пожертвование через ЮMoney, Т-Банк или кошелёк в Telegram (@walt) на развитие сайта."
+description: "Как поддержать Coolray X50 Wiki: добровольное пожертвование через ЮMoney или кошелёк в Telegram (@walt) на развитие сайта."
 ---
 
 # Поддержать проект
