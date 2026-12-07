@@ -252,7 +252,7 @@ pre code { background: none; padding: 0; }
 
 /* Подарок под логотипом → /pages/support/ */
 .brand-box { display: flex; flex-direction: column; flex: none; line-height: 1.2; }
-.gift-link { font-size: .78rem; color: var(--muted); white-space: nowrap; }
+.gift-link { font-size: .78rem; color: var(--muted); white-space: nowrap; align-self: center; }
 .gift-link:hover { color: var(--accent); text-decoration: none; }
 .gift { display: inline-block; animation: gift-wiggle 4s ease-in-out infinite; transform-origin: 50% 80%; }
 .gift-link:hover .gift { animation: gift-spin .8s ease-in-out; }
