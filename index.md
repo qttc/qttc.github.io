@@ -2,8 +2,8 @@
 title: "Geely Coolray / Belgee X50 Wiki — прошивки, CarPlay, ТО и запчасти"
 layout: page
 permalink: /
-last_modified_at: 2026-12-07
-description: "Всё для владельцев Geely Coolray / Belgee X50 (в Китае — Geely Binyue): где скачать прошивки и как сделать откат, приложения для головного устройства, CarPlay/Carlinkit, каталоги запчастей и инструкции по типовым проблемам."
+last_modified_at: 2026-12-18
+description: "Всё для владельцев Geely Coolray / Belgee X50, в том числе рестайлинга Coolray 2023–2025 (в Китае — Geely Binyue): где скачать прошивки и как сделать откат, приложения для головного устройства, CarPlay/Carlinkit, каталоги запчастей и инструкции по типовым проблемам."
 image: /assets/logo.png
 ---
 
@@ -15,12 +15,13 @@ image: /assets/logo.png
 
 ## Для каких машин
 
-Сайт о **дорестайлинговых** Geely Coolray и Belgee X50:
+- **Geely Coolray 2020–2023 и Belgee X50** (кузов SX11, 3 цилиндра) — всё: [прошивка](/pages/community/), [приложения](/pages/apps/), [CarPlay](/pages/carlinkit/), [ТО](/pages/to/), [запчасти](/pages/parts/), [проблемы](/pages/problems/)
+- **Belgee X50 с новым ГУ** на Android 9 (с начала 2024) — всё, кроме Community; для этого ГУ есть [Lunaris](/pages/community/#установится-ли-community-на-belgee-x50)
+- **Geely Coolray 2023–2025** (рестайлинг, 4 цилиндра) — [рестайлинг](/pages/restyle/): прошивка ГУ IHU715, регистратор, ACC; а также [ТО](/pages/to-restyle/), [ключ](/pages/key/#ключ-coolray-2023-belgee-x50-и-нового-belgee-x50), [лампы](/pages/lamps/#coolray-2023-belgee-x50-coolray-2026), [значки](/pages/warning-lights/#belgee-x50-и-coolray-2026), [зима](/pages/winter/), [сигнализация](/pages/alarm/)
+- **Belgee X50+ и Coolray 2026** — [версии](/pages/versions/#belgee-x50-и-coolray-2026), [ТО](/pages/to-restyle/), [ключ](/pages/key/#ключ-coolray-2023-belgee-x50-и-нового-belgee-x50), [лампы](/pages/lamps/#coolray-2023-belgee-x50-coolray-2026), [значки](/pages/warning-lights/#belgee-x50-и-coolray-2026)
+- **Geely Binyue из Китая** — что подходит, на странице [версии](/pages/versions/#geely-binyue-из-китая)
 
-- **Модели:** Geely Coolray (в России 2020–2023) и Belgee X50 (с сентября 2023) — кузов SX11, трёхцилиндровый мотор 1,5 л турбо
-- **Головное устройство:** старое, на Android 4.3 (тёмный интерфейс, меню снизу). На Belgee X50 с начала 2024 года ставили новое ГУ на Android 9 — для него Community не подходит
-- **Не рестайлинг** Coolray 2023, **не Belgee X50+** и не Coolray 2026 — у них другой мотор и другая мультимедиа
-- **Китайский Geely Binyue** из параллельного импорта — та же модель, но с другой мультимедиа
+Прошивка Community, приложения и CarPlay-разделы — только для старого ГУ на Android 4.3 (тёмный интерфейс, меню снизу).
 
 Как отличить версии, какая ревизия ГУ (H30/H40/H50) у вас и что подходит для Binyue — на странице [Версии Coolray и Belgee X50](/pages/versions/). Что доступно для нового ГУ — в [разделе про Belgee X50](/pages/community/#установится-ли-community-на-belgee-x50).
 
@@ -35,6 +36,7 @@ image: /assets/logo.png
 - 🔹 [CarPlay / Carlinkit](/pages/carlinkit/) — подключение, частые ошибки и быстрые решения
   - [CarPlay без донгла](/pages/carplay-no-dongle/) — бесплатное приложение coorlay
 - 🔹 [Версии машины](/pages/versions/) — дорестайлинг, рестайлинг, X50+, Binyue, ревизии ГУ H30/H40/H50
+  - [Coolray 2023–2025 (рестайлинг)](/pages/restyle/) — прошивка ГУ, регистратор, круиз ACC, старт-стоп
 - 🔹 [Техничка](/pages/parts/) — каталоги запчастей, артикулы, полезные ссылки
   - [ТО и расходники](/pages/to/) — регламент ТО, оригинал и аналоги, комплект ГРМ
   - [ТО рестайлинга](/pages/to-restyle/) — Coolray 2023+, X50+, Coolray 2026: жидкости и регламент

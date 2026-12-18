@@ -18,6 +18,7 @@
 - [CarPlay / Carlinkit](https://qttc.github.io/pages/carlinkit/)
   - [CarPlay без донгла (coorlay)](https://qttc.github.io/pages/carplay-no-dongle/)
 - [Версии машины](https://qttc.github.io/pages/versions/)
+  - [Coolray 2023–2025 (рестайлинг)](https://qttc.github.io/pages/restyle/)
 - [Техничка](https://qttc.github.io/pages/parts/) — каталоги и PDF
   - [ТО и расходники](https://qttc.github.io/pages/to/)
   - [ТО рестайлинга](https://qttc.github.io/pages/to-restyle/) — Coolray 2023+, X50+, Coolray 2026
