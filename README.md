@@ -31,6 +31,7 @@
   - [Масло и жидкости](https://qttc.github.io/pages/oil/)
   - [Коды краски](https://qttc.github.io/pages/paint-codes/)
 - [Coolray зимой](https://qttc.github.io/pages/winter/)
+- [Сигнализация и автозапуск](https://qttc.github.io/pages/alarm/)
 - [Проблемы и решения](https://qttc.github.io/pages/problems/)
   - [Значки на приборной панели](https://qttc.github.io/pages/warning-lights/)
 - [Поддержать проект](https://qttc.github.io/pages/support/) — ЮMoney и Telegram @walt
