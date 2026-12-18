@@ -47,7 +47,8 @@
 Кроме `sitemap.xml` есть `sitemap.txt` и `sitemap-pages.xml` (тот же список под новым URL — GSC
 месяцами держал старую карту в «Не получено»); обе указаны в `robots.txt`. `assets/pdf` из sitemap исключены
 (`defaults` в `_config.yml`). Старый адрес `/community/` — `community.html`: переадресация meta refresh +
-canonical на `/pages/community/`, `sitemap: false` (GitHub Pages не умеет 301).
+canonical на `/pages/community/`, `sitemap: false` (GitHub Pages не умеет 301). Так же `parts.html`:
+`/parts/` → `/pages/parts/` (Яндекс получал 404 на `/parts`).
 
 Настройки в `_config.yml`:
 - `support:` — ссылки для кнопок «Поддержать» (`yoomoney`, `tbank`, `wallet`, `wallet_qr`, `wallet_coin`).

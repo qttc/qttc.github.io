@@ -1,0 +1,19 @@
+---
+layout: null
+sitemap: false
+permalink: /parts/
+---
+{%- comment -%}Короткий адрес /parts (Яндекс получал 404): переадресация на /pages/parts/ (GitHub Pages не умеет 301 — meta refresh Google считает переадресацией).{%- endcomment -%}
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Запчасти и каталоги — переадресация</title>
+  <link rel="canonical" href="{{ '/pages/parts/' | absolute_url }}">
+  <meta http-equiv="refresh" content="0; url={{ '/pages/parts/' | relative_url }}">
+  <script>location.replace("{{ '/pages/parts/' | relative_url }}" + location.hash)</script>
+</head>
+<body>
+  <p>Страница переехала: <a href="{{ '/pages/parts/' | relative_url }}">запчасти и каталоги</a>.</p>
+</body>
+</html>
