@@ -17,7 +17,7 @@ image: /assets/to-bhe15/to-card-x50plus.jpg
 
 ![Geely Coolray 2026 с 4-цилиндровым мотором BHE15, серый, вид спереди справа](/assets/to-bhe15/coolray-2026.jpg){: width="761" height="328" loading="lazy"}
 
-_Geely Coolray 2026. Изображение с [официального сайта Geely](https://www.geely.com/en/models/coolray)._
+_Geely Coolray 2026. Изображение с [официального сайта Geely](https://www.geely.com/en/models/coolray){:rel="nofollow noopener"}._
 
 ## Для каких машин эта страница
 

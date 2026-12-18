@@ -2,7 +2,7 @@
 title: "Предохранители Geely Coolray / Belgee X50: схема блоков и расшифровка"
 layout: page
 permalink: /pages/fuses/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-18
 parent: /pages/parts/
 crumb: "Предохранители"
 faq: true
@@ -168,6 +168,9 @@ _[К оглавлению](#оглавление)_
 ### <span class="faq-ico" aria-hidden="true">📍</span> Где находятся предохранители на Geely Coolray / Belgee X50?
 
 Блоков два: в моторном отсеке слева (под крышкой с защёлкой) и в салоне — в левой части приборной панели под рулём, за защитной крышкой.
+
+### <span class="faq-ico" aria-hidden="true">💦</span> Какой предохранитель отвечает за омыватель?
+Моторчик омывателя — IF13 на 15&nbsp;A в салонном блоке (слева под рулём). Задний дворник — IF16 на 10&nbsp;A там же, передний — EF28 на 20&nbsp;A в моторном отсеке.
 
 ### <span class="faq-ico" aria-hidden="true">🔌</span> Какой предохранитель отвечает за прикуриватель?
 

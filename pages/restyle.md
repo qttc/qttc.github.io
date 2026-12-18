@@ -14,7 +14,7 @@ description: "Рестайлинговый Geely Coolray 2023–2025 с мото
 
 ![Geely Coolray 2023 (рестайлинг, SX11-A3): светодиодные фары, решётка в сетку, вид спереди](/assets/restyle/coolray-2023.jpg){: width="578" height="406" loading="lazy"}
 
-_Geely Coolray 2023. Изображение с сайта [kolesa.kz](https://kolesa.kz)._
+_Geely Coolray 2023. Изображение с сайта [kolesa.kz](https://kolesa.kz){:rel="nofollow noopener"}._
 
 У каждого утверждения указан источник:
 - **РЭ** — [руководство по эксплуатации Coolray 2023](https://cdn.perxis.ru/originals/d1elmp8beucc73er1hd0/original), с номером страницы;
