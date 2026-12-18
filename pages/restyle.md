@@ -12,9 +12,9 @@ description: "Рестайлинговый Geely Coolray 2023–2025 с мото
 
 Остальной сайт в основном про дорестайлинговый Coolray и Belgee X50. Здесь собрано то, что отличается у рестайлинга 2023–2025 годов, и ссылки на разделы о нём на других страницах.
 
-![Geely Coolray 2023 (рестайлинг, SX11-A3): светодиодные фары, решётка в сетку, вид спереди сбоку](/assets/restyle/coolray-2023.jpg){: width="800" height="449" loading="lazy"}
+![Geely Coolray 2023 (рестайлинг, SX11-A3): светодиодные фары, решётка в сетку, вид спереди](/assets/restyle/coolray-2023.jpg){: width="578" height="406" loading="lazy"}
 
-_Geely Coolray 2023. Изображение с официального сайта Geely в России (geely-motors.com, страница модели 2023 года, [архивная копия](https://web.archive.org/web/20231121070949/https://www.geely-motors.com/model/geely-coolray-2023))._
+_Geely Coolray 2023. Изображение с сайта [kolesa.kz](https://kolesa.kz)._
 
 У каждого утверждения указан источник:
 - **РЭ** — [руководство по эксплуатации Coolray 2023](https://cdn.perxis.ru/originals/d1elmp8beucc73er1hd0/original), с номером страницы;
