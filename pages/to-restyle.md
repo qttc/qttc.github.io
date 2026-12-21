@@ -2,6 +2,7 @@
 title: "ТО и жидкости Geely Coolray 2023+, Belgee X50+, Coolray 2026: регламент, масло, антифриз"
 layout: page
 permalink: /pages/to-restyle/
+car: рестайлинг
 last_modified_at: 2026-11-27
 parent: /pages/parts/
 crumb: "ТО рестайлинга"

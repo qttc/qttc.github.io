@@ -2,6 +2,7 @@
 title: "Объём масла Geely Coolray 2020–2023 / Belgee X50 (JLH-3G15TD), антифриз, тормозная жидкость"
 layout: page
 permalink: /pages/oil/
+car: дорестайлинг
 last_modified_at: 2026-12-15
 parent: /pages/parts/
 crumb: "Масло и жидкости"

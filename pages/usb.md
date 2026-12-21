@@ -2,6 +2,7 @@
 title: "Как подготовить флешку для ГУ Geely Coolray / Belgee X50: FAT32, MBR, до 8 ГБ"
 layout: page
 permalink: /pages/usb/
+car: дорестайлинг
 last_modified_at: 2026-11-15
 parent: /pages/community/
 crumb: "Флешка для ГУ"

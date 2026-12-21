@@ -2,6 +2,7 @@
 title: "Как вернуть заводскую прошивку ГУ Geely Coolray / Belgee X50: откат Community и сброс при бутлупе"
 layout: page
 permalink: /pages/rollback/
+car: дорестайлинг
 last_modified_at: 2026-12-05
 parent: /pages/community/
 crumb: "Возврат к заводской прошивке"

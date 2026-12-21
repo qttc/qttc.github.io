@@ -2,6 +2,7 @@
 title: "ТО Geely Coolray 2020–2023 / Belgee X50: регламент, фильтры, ГРМ, артикулы"
 layout: page
 permalink: /pages/to/
+car: дорестайлинг
 last_modified_at: 2026-12-05
 parent: /pages/parts/
 crumb: "ТО и расходники"

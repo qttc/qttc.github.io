@@ -2,6 +2,7 @@
 title: "Где находятся предохранители Geely Coolray / Belgee X50: блок в салоне и под капотом, схема"
 layout: page
 permalink: /pages/fuses/
+car: дорестайлинг
 last_modified_at: 2026-12-21
 parent: /pages/parts/
 crumb: "Предохранители"

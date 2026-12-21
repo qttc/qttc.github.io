@@ -2,6 +2,7 @@
 title: "Робот 7DCT Geely Coolray: режимы, замена масла, перегрев"
 layout: page
 permalink: /pages/dct/
+car: дорестайлинг
 last_modified_at: 2026-11-27
 parent: /pages/parts/
 crumb: "Коробка 7DCT"

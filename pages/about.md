@@ -2,6 +2,7 @@
 title: "О сайте Coolray X50 Wiki: кто делает и откуда берутся факты"
 layout: page
 permalink: /pages/about/
+car: служебная
 last_modified_at: 2026-12-07
 crumb: "О сайте"
 image: /assets/logo.png

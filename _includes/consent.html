@@ -1,4 +1,4 @@
-{% comment %}Яндекс Метрика грузится только после «Разрешить»; карта кликов, переходы по ссылкам и Вебвизор выключены — так написано в /pages/privacy/. Выбор хранится в localStorage (ключ metrika-consent), источник входа вкладки — в sessionStorage (entry-referrer).{% endcomment %}
+{% comment %}Яндекс Метрика грузится только после «Разрешить»; карта кликов, переходы по ссылкам и Вебвизор выключены — так написано в /pages/privacy/. Выбор хранится в localStorage (ключ metrika-consent), источник входа вкладки, её utm-метки и число страниц до согласия — в sessionStorage (entry-referrer, entry-utm, pages-before-consent).{% endcomment %}
 <div class="consent" id="consent" role="region" aria-label="Сбор статистики" hidden>
   <button type="button" class="consent-close" data-consent="no" aria-label="Закрыть">&times;</button>
   <p>Помогите сделать сайт лучше — разрешите собирать статистику. <a href="{{ '/pages/privacy/' | relative_url }}">Подробнее</a></p>
@@ -8,29 +8,42 @@
 </div>
 <script>
 (function () {
-  var KEY = "metrika-consent", ID = {{ site.metrika_id }}, REF = "entry-referrer", T0 = Date.now();
+  var KEY = "metrika-consent", ID = {{ site.metrika_id }}, T0 = Date.now();
+  var REF = "entry-referrer", UTM = "entry-utm", SEEN = "pages-before-consent";
+  var CAR = {{ page.car | default: "все версии" | jsonify }};  // front matter `car:` → параметр «Версия машины»
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
-  // Откуда пришли на первую страницу вкладки: только в sessionStorage, до согласия никуда не уходит.
-  // Нужен, когда «Разрешить» жмут не на первой странице — иначе Метрика пишет визит как «Внутренние переходы».
+  function ss(k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } }
+  // Откуда пришли на первую страницу вкладки и её utm-метки: только в sessionStorage, до согласия никуда не уходят.
+  // Нужны, когда «Разрешить» жмут не на первой странице — иначе Метрика пишет визит как «Внутренние переходы».
   var internal = document.referrer.indexOf(location.origin + "/") === 0;
-  try {
-    if (!internal && sessionStorage.getItem(REF) === null) {
-      var u = document.referrer ? new URL(document.referrer) : null;  // без query и #: там бывают токены и поисковые фразы
-      sessionStorage.setItem(REF, u ? u.origin + u.pathname : "");
-    }
-  } catch (e) {}
+  if (!internal && ss(REF) === null) {
+    var u = document.referrer ? new URL(document.referrer) : null;  // без query и #: там бывают токены и поисковые фразы
+    ss(REF, u ? u.origin + u.pathname : "");
+    ss(UTM, location.search.slice(1).split("&").filter(function (x) { return /^utm_/.test(x); }).join("&"));
+  }
+  if (get() !== "yes") ss(SEEN, String((+ss(SEEN) || 0) + 1));  // сколько страниц открыто до согласия
   function load(justAgreed) {
-    var entry = null;
-    try { entry = sessionStorage.getItem(REF); } catch (e) {}
+    var entry = ss(REF), utm = ss(UTM) || "";
     var fix = justAgreed && internal && entry !== null;
+    var params = { "Версия машины": CAR };
+    if (justAgreed) {
+      var s = (Date.now() - T0) / 1000;
+      params["Согласие"] = { "страница по счёту": +ss(SEEN) || 1,
+        "секунд на странице": s < 5 ? "до 5" : s < 15 ? "5–15" : s < 60 ? "15–60" : "больше 60" };
+    }
     (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
     m[i].l=1*new Date();
     for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
     k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
     (window, document, "script", "https://mc.yandex.ru/metrika/tag.js?id=" + ID, "ym");
-    ym(ID, "init", { ssr: true, clickmap: false, trackLinks: false, accurateTrackBounce: true, webvisor: false, defer: fix });
-    if (fix) ym(ID, "hit", location.href, { referer: entry, title: document.title });
+    ym(ID, "init", { ssr: true, clickmap: false, trackLinks: false, accurateTrackBounce: true, webvisor: false,
+                     defer: fix, params: fix ? undefined : params });
+    if (fix) {
+      var url = location.href;
+      if (utm && !/[?&]utm_/.test(url)) url = url.replace(/(#.*)?$/, (location.search ? "&" : "?") + utm + "$1");
+      ym(ID, "hit", url, { referer: entry, title: document.title, params: params });
+    }
     // Счётчик стартует только по «Разрешить»: кто читал страницу дольше 15 с до клика — не отказ
     if (justAgreed && Date.now() - T0 > 15000) ym(ID, "notBounce");
   }

@@ -2,6 +2,7 @@
 title: "Geely Coolray 2023–2025 (рестайлинг): прошивка ГУ, регистратор, круиз ACC, старт-стоп"
 layout: page
 permalink: /pages/restyle/
+car: рестайлинг
 last_modified_at: 2026-12-18
 faq: true
 image: /assets/restyle/coolray-2023.jpg

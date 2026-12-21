@@ -2,6 +2,7 @@
 title: "CarPlay на Geely Coolray без донгла: приложение coorlay"
 layout: page
 permalink: /pages/carplay-no-dongle/
+car: дорестайлинг
 last_modified_at: 2026-11-27
 parent: /pages/carlinkit/
 crumb: "CarPlay без донгла"

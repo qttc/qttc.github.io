@@ -2,6 +2,7 @@
 title: "CarPlay и Android Auto на Geely Coolray / Belgee X50"
 layout: page
 permalink: /pages/carlinkit/
+car: дорестайлинг
 last_modified_at: 2026-11-13
 description: "CarPlay и Android Auto на Geely Coolray / Belgee X50 через донгл Carlinkit: какие версии подходят, чем отличаются, где купить, как настроить и что делать, если соединение отваливается."
 image: /assets/logo.png

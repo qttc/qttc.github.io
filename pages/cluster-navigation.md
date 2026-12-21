@@ -2,6 +2,7 @@
 title: "Стрелки навигации на приборной панели Geely Coolray / Belgee X50"
 layout: page
 permalink: /pages/cluster-navigation/
+car: дорестайлинг
 last_modified_at: 2026-11-12
 parent: /pages/apps/
 crumb: "Навигация на приборке"

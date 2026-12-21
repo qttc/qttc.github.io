@@ -2,6 +2,7 @@
 title: "Прошивка магнитолы Geely Coolray / Belgee X50: Community — установка и откат"
 layout: page
 permalink: /pages/community/
+car: дорестайлинг
 last_modified_at: 2026-11-15
 faq: true
 description: "Прошивка Community для штатной магнитолы (ГУ) Geely Coolray / Belgee X50: где скачать, как установить с флешки, что добавляет и как вернуть заводскую прошивку."

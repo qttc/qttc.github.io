@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
 
+# utm-метки в наших ссылках (Telegram, GitHub, Drive2) — не отдельные страницы для Яндекса
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content
+
 Sitemap: https://qttc.github.io/sitemap.xml
 Sitemap: https://qttc.github.io/sitemap-pages.xml

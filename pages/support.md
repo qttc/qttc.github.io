@@ -2,6 +2,7 @@
 title: "Поддержать Coolray X50 Wiki — донат через ЮMoney или Telegram (@walt)"
 layout: page
 permalink: /pages/support/
+car: служебная
 last_modified_at: 2026-12-07
 crumb: "Поддержать проект"
 faq: true
