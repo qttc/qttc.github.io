@@ -1,0 +1,41 @@
+{% comment %}Выбор машины на главной: кнопка → подборка важных ссылок из _data/cars.yml.
+Выбор хранится в localStorage `my-car` (не cookie); в Метрику уходит только при согласии (userParams «Машина»).
+Без JS блок скрыт — остаётся список «Для каких машин».{% endcomment %}
+<section class="car-pick" id="car-pick" hidden aria-labelledby="car-pick-title">
+  <p class="car-pick-title" id="car-pick-title"><b>Ваша машина?</b> Покажем главное для неё.</p>
+  <div class="car-pick-chips" role="group" aria-label="Выбор машины">
+    {%- for car in site.data.cars %}
+    <button type="button" data-car="{{ car.id }}" aria-pressed="false" title="{{ car.hint }}">{{ car.label }}</button>
+    {%- endfor %}
+  </div>
+  <p class="car-pick-help">Не знаете, какая у вас? <a href="{{ '/pages/versions/' | relative_url }}">Как узнать версию</a></p>
+  {%- for car in site.data.cars %}
+  <div class="car-pick-links" data-car-links="{{ car.id }}" hidden>
+    <p class="car-pick-sub">Важное для {{ car.label }} <span>({{ car.hint }})</span>:</p>
+    <ul>{% for l in car.links %}<li><a href="{{ l[1] | relative_url }}">{{ l[0] }}</a></li>{% endfor %}</ul>
+  </div>
+  {%- endfor %}
+</section>
+<script>
+(function () {
+  var KEY = "my-car", box = document.getElementById("car-pick");
+  var labels = {{ site.data.cars | map: "id" | jsonify }}.reduce(function (o, id, i) {
+    o[id] = {{ site.data.cars | map: "label" | jsonify }}[i]; return o; }, {});
+  function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function show(id) {
+    box.querySelectorAll("[data-car]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.car === id)); });
+    box.querySelectorAll("[data-car-links]").forEach(function (d) { d.hidden = d.dataset.carLinks !== id; });
+  }
+  box.hidden = false;
+  var cur = get();
+  if (labels[cur]) show(cur);
+  box.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-car]");
+    if (!b) return;
+    try { localStorage.setItem(KEY, b.dataset.car); } catch (err) {}
+    show(b.dataset.car);
+    // Метрика есть только после «Разрешить» — без согласия выбор никуда не уходит
+    if (window.ym && {{ site.metrika_id | default: 0 }}) ym({{ site.metrika_id | default: 0 }}, "userParams", { "Машина": labels[b.dataset.car] });
+  });
+})();
+</script>

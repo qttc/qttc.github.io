@@ -10,7 +10,7 @@
 (function () {
   var KEY = "metrika-consent", ID = {{ site.metrika_id }}, T0 = Date.now();
   var REF = "entry-referrer", UTM = "entry-utm", SEEN = "pages-before-consent";
-  var CAR = {{ page.car | default: "все версии" | jsonify }};  // front matter `car:` → параметр «Версия машины»
+  var CAR = {{ page.car | default: "все версии" | jsonify }};  // front matter `car:` → параметр «Страница для версии»
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
   function ss(k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } }
@@ -26,7 +26,7 @@
   function load(justAgreed) {
     var entry = ss(REF), utm = ss(UTM) || "";
     var fix = justAgreed && internal && entry !== null;
-    var params = { "Версия машины": CAR };
+    var params = { "Страница для версии": CAR };
     if (justAgreed) {
       var s = (Date.now() - T0) / 1000;
       params["Согласие"] = { "страница по счёту": +ss(SEEN) || 1,
@@ -46,6 +46,10 @@
     }
     // Счётчик стартует только по «Разрешить»: кто читал страницу дольше 15 с до клика — не отказ
     if (justAgreed && Date.now() - T0 > 15000) ym(ID, "notBounce");
+    // Машина, выбранная на главной (_includes/car-pick.html)
+    var car = null; try { car = localStorage.getItem("my-car"); } catch (e) {}
+    var CARS = {{ site.data.cars | map: "id" | jsonify }}, LABELS = {{ site.data.cars | map: "label" | jsonify }};
+    if (CARS.indexOf(car) >= 0) ym(ID, "userParams", { "Машина": LABELS[CARS.indexOf(car)] });
   }
   // Отзыв согласия: стереть cookie и записи Метрики (_ym*, mdd), иначе id посетителя остаётся в браузере
   function wipe() {

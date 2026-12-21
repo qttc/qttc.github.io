@@ -208,6 +208,24 @@ pre code { background: none; padding: 0; }
 }
 .consent .consent-close:hover { color: var(--ink); }
 
+/* --- Выбор машины на главной --- */
+.car-pick { margin: 0 0 1.6em; padding: 14px 16px; background: var(--callout); border: 1px solid var(--border); border-radius: var(--radius); }
+.car-pick[hidden], .car-pick-links[hidden] { display: none; }
+.car-pick p { margin: 0 0 .6em; }
+.car-pick-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 .6em; }
+.car-pick-chips button {
+  font: inherit; font-size: .92rem; cursor: pointer; padding: 6px 12px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--bg); color: var(--ink);
+}
+.car-pick-chips button:hover { border-color: var(--accent); }
+.car-pick-chips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.car-pick-help { font-size: .9rem; color: var(--muted); }
+.car-pick-links { margin-top: .8em; padding-top: .8em; border-top: 1px solid var(--border); }
+.car-pick-sub { font-weight: 600; }
+.car-pick-sub span { font-weight: 400; color: var(--muted); }
+.car-pick-links ul { margin: 0; padding-left: 1.2em; }
+.car-pick-links li { margin: .25em 0; }
+
 /* --- Хлебные крошки --- */
 .breadcrumbs { font-size: .85rem; color: var(--muted); margin: 0 0 1em; }
 .breadcrumbs a { color: var(--muted); }
