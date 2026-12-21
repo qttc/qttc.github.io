@@ -1,30 +1,20 @@
 # Выбор машины на главной (_includes/car-pick.html): кнопка → подборка важных ссылок.
 # id — значение в localStorage `my-car`; label — текст кнопки и параметр «Машина» в Метрике.
+# Не больше 3 ссылок: блок на телефоне и так высокий.
 - id: pre
   label: "Coolray 2020–2023 / Belgee X50"
   hint: "кузов SX11, 3 цилиндра, магнитола на Android 4.3"
   links:
     - ["Значки на приборной панели", "/pages/warning-lights/"]
     - ["ТО и расходники", "/pages/to/"]
-    - ["Масло и жидкости", "/pages/oil/"]
-    - ["Предохранители", "/pages/fuses/"]
-    - ["Ключ: батарейка, «ключ не найден»", "/pages/key/"]
-    - ["Прошивка Community", "/pages/community/"]
-    - ["Приложения для магнитолы", "/pages/apps/"]
-    - ["CarPlay и Android Auto", "/pages/carlinkit/"]
-    - ["Проблемы и решения", "/pages/problems/"]
+    - ["Прошивка и приложения для магнитолы", "/pages/community/"]
 - id: newgu
   label: "Belgee X50 с новой магнитолой (2024+)"
   hint: "кузов SX11, магнитола на Android 9"
   links:
     - ["Значки на приборной панели", "/pages/warning-lights/"]
     - ["ТО и расходники", "/pages/to/"]
-    - ["Масло и жидкости", "/pages/oil/"]
-    - ["Предохранители", "/pages/fuses/"]
-    - ["Ключ: батарейка, «ключ не найден»", "/pages/key/"]
     - ["Прошивка для новой магнитолы (Lunaris)", "/pages/community/#установится-ли-community-на-belgee-x50"]
-    - ["Аккумулятор", "/pages/battery/"]
-    - ["Проблемы и решения", "/pages/problems/"]
 - id: restyle
   label: "Coolray 2023–2025"
   hint: "рестайлинг, 4 цилиндра"
@@ -32,10 +22,6 @@
     - ["Всё о рестайлинге: прошивка, регистратор, ACC", "/pages/restyle/"]
     - ["ТО и жидкости рестайлинга", "/pages/to-restyle/"]
     - ["Значки на приборной панели", "/pages/warning-lights/#belgee-x50-и-coolray-2026"]
-    - ["Ключ рестайлинга", "/pages/key/#ключ-coolray-2023-belgee-x50-и-нового-belgee-x50"]
-    - ["Лампы", "/pages/lamps/#coolray-2023-belgee-x50-coolray-2026"]
-    - ["Сигнализация и автозапуск", "/pages/alarm/"]
-    - ["Зимой: прогрев, подогревы", "/pages/winter/"]
 - id: x50plus
   label: "Belgee X50+ / Coolray 2026"
   hint: "новый кузов"
@@ -43,6 +29,3 @@
     - ["Чем отличается от других версий", "/pages/versions/#belgee-x50-и-coolray-2026"]
     - ["ТО и жидкости", "/pages/to-restyle/"]
     - ["Значки на приборной панели", "/pages/warning-lights/#belgee-x50-и-coolray-2026"]
-    - ["Ключ", "/pages/key/#ключ-coolray-2023-belgee-x50-и-нового-belgee-x50"]
-    - ["Лампы", "/pages/lamps/#coolray-2023-belgee-x50-coolray-2026"]
-    - ["Гарантия", "/pages/warranty/"]
