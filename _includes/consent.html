@@ -1,4 +1,4 @@
-{% comment %}Яндекс Метрика грузится только после «Разрешить»; карта кликов, переходы по ссылкам и Вебвизор выключены — так написано в /pages/privacy/. Выбор хранится в localStorage (ключ metrika-consent).{% endcomment %}
+{% comment %}Яндекс Метрика грузится только после «Разрешить»; карта кликов, переходы по ссылкам и Вебвизор выключены — так написано в /pages/privacy/. Выбор хранится в localStorage (ключ metrika-consent), источник входа вкладки — в sessionStorage (entry-referrer).{% endcomment %}
 <div class="consent" id="consent" role="region" aria-label="Сбор статистики" hidden>
   <button type="button" class="consent-close" data-consent="no" aria-label="Закрыть">&times;</button>
   <p>Помогите сделать сайт лучше — разрешите собирать статистику. <a href="{{ '/pages/privacy/' | relative_url }}">Подробнее</a></p>
@@ -8,16 +8,29 @@
 </div>
 <script>
 (function () {
-  var KEY = "metrika-consent", ID = {{ site.metrika_id }};
+  var KEY = "metrika-consent", ID = {{ site.metrika_id }}, REF = "entry-referrer";
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
-  function load() {
+  // Откуда пришли на первую страницу вкладки: только в sessionStorage, до согласия никуда не уходит.
+  // Нужен, когда «Разрешить» жмут не на первой странице — иначе Метрика пишет визит как «Внутренние переходы».
+  var internal = document.referrer.indexOf(location.origin + "/") === 0;
+  try {
+    if (!internal && sessionStorage.getItem(REF) === null) {
+      var u = document.referrer ? new URL(document.referrer) : null;  // без query и #: там бывают токены и поисковые фразы
+      sessionStorage.setItem(REF, u ? u.origin + u.pathname : "");
+    }
+  } catch (e) {}
+  function load(justAgreed) {
+    var entry = null;
+    try { entry = sessionStorage.getItem(REF); } catch (e) {}
+    var fix = justAgreed && internal && entry !== null;
     (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
     m[i].l=1*new Date();
     for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
     k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
     (window, document, "script", "https://mc.yandex.ru/metrika/tag.js?id=" + ID, "ym");
-    ym(ID, "init", { ssr: true, clickmap: false, trackLinks: false, accurateTrackBounce: true, webvisor: false });
+    ym(ID, "init", { ssr: true, clickmap: false, trackLinks: false, accurateTrackBounce: true, webvisor: false, defer: fix });
+    if (fix) ym(ID, "hit", location.href, { referer: entry, title: document.title });
   }
   // Отзыв согласия: стереть cookie и записи Метрики (_ym*, mdd), иначе id посетителя остаётся в браузере
   function wipe() {
@@ -42,7 +55,7 @@
     if (!b) return;
     set(b.dataset.consent);
     box.hidden = true;
-    if (b.dataset.consent === "yes") load();
+    if (b.dataset.consent === "yes") load(true);
   });
   // Кнопки на странице политики: сменить выбор
   document.querySelectorAll("[data-consent-reset]").forEach(function (b) {
