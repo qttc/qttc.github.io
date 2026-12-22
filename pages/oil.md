@@ -3,7 +3,7 @@ title: "Объём масла Geely Coolray 2020–2023 / Belgee X50 (JLH-3G15TD
 layout: page
 permalink: /pages/oil/
 car: дорестайлинг
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 parent: /pages/parts/
 crumb: "Масло и жидкости"
 faq: true
@@ -21,7 +21,7 @@ image: /assets/fluids-table.jpg
 
 | | Что и сколько | Замена |
 | --- | --- | --- |
-| 🛢️ **Мотор** | **5,6&nbsp;л** 0W-20 (выше −30&nbsp;°C — 5W-40), [выбрать](#проверенные-масла-для-двигателя) | 10&nbsp;000&nbsp;км или 1&nbsp;год |
+| 🛢️ **Мотор** | **5,6&nbsp;л** 0W-20 (от −30&nbsp;°C и теплее — 5W-40), [выбрать](#проверенные-масла-для-двигателя) | 10&nbsp;000&nbsp;км или 1&nbsp;год |
 | ⚙️ **Коробка** | **4,0&nbsp;л** DCTF, Shell Spirax S5 DCT10, [выбрать](#проверенные-масла-для-коробки) | 90&nbsp;000&nbsp;км или 4&nbsp;года |
 | ❄️ **Антифриз** | **6,5&nbsp;л** Geely −40&nbsp;°C или G12&nbsp;/&nbsp;G12+ | 40&nbsp;000&nbsp;км или 2&nbsp;года |
 | 🛑 **Тормоза** | **0,78&nbsp;л** DOT4 | 40&nbsp;000&nbsp;км или 2&nbsp;года |
@@ -45,8 +45,10 @@ image: /assets/fluids-table.jpg
 | Двигатель | JLH-3G15TD |
 | Объём при замене | **5,6 ± 0,1 л** с заменой фильтра, 5,3 л без замены фильтра (сухой двигатель — 6,6 л) |
 | Замена масла и фильтра | каждые **10 000 км или 12 месяцев**, первая — на ТО-0 (3 000 км) |
-| Рекомендация Geely | Lopal 1 Advanced Fully Synthetic SP 0W-20 |
-| Также допустимо по руководству | **API SN Plus SAE 5W-40** — только при температуре выше −30 °C; в мороз ниже −30 °C — только 0W-20 с допуском VCC RBS0-2AE |
+| Рекомендация Geely | Lopal 1 Advanced Fully Synthetic SP 0W-20; также S-OIL Seven Gold #9 C5 0W-20 и Gepcyn Jieshun 2 SP C5 0W-20 |
+| Также допустимо по руководству | **API SN Plus SAE 5W-40**, допуск Volvo для него не требуется — от −30 °C и теплее, в том числе в жару; в мороз сильнее −30 °C — только 0W-20 с допуском VCC RBS0-2AE |
+
+🌡️ **В жару.** Service Manual советует при высокой температуре воздуха более вязкое масло, но вязкость не называет. По руководству 5W-40 разрешено при любой температуре от −30 °C и теплее, то есть и летом, и в жарком климате. На Филиппинах, где жарко круглый год, дилеры Geely на ТО заливали в этот же 3-цилиндровый мотор 5W-40, хотя в местном руководстве указано 0W-20; владельцы в 2020 году просили Geely это пояснить, ответа не опубликовано ([петиция](https://www.change.org/p/geely-philippines-clarification-for-the-recommended-oil-grade-during-pms-of-our-geely-coolray){:rel="nofollow noopener"}).
 
 💡 Подходит масло 0W-20 с этими допусками — ниже список проверенных владельцами. На замену нужно около 5,6 л: удобно взять канистру 4–5 л и литровую.
 
@@ -62,7 +64,7 @@ _[К оглавлению](#оглавление)_
 
 | Масло | Артикул |
 | --- | --- |
-| Lopal 1 Advanced Fully Synthetic SP 0W-20 | 1 л — LP0W20AFS1L; 4 л — LP0W20AFS4L |
+| Lopal 1 Advanced Fully Synthetic SP 0W-20 | LPL36585 ([сайт Lopal](https://lopal-oil.ru/catalog/motornye-masla-dlya-legkovykh-avtomobiley-i-lyegkikh-gruzovikov/motornoe-maslo-lopal-1-advanced-fully-synthetic-series-sp-0w-20-1057770924/)) |
 | Valvoline SYNPOWER FE 0W-20 | 1 л — 872583; 5 л — 872584 |
 | MANNOL LEGEND FORMULA C5 0W-20 | 1 л — MN7921-1; 5 л — MN7921-5 |
 | Petrol Ofisi MAXIMA HYBRID 0W-20 | 4 л — 400000419 |
@@ -222,7 +224,10 @@ _[К оглавлению](#оглавление)_
 В 3-цилиндровый JLH-3G15TD (Coolray 2020–2023, Belgee X50 в старом кузове) при замене входит 5,6 ± 0,1 л (на сухой двигатель — 6,6 л). У 4-цилиндровых Coolray 2023+, X50+ и Coolray 2026 — 4,3 л, см. [ТО рестайлинга](/pages/to-restyle/).
 
 ### <span class="faq-ico" aria-hidden="true">🧴</span> Какое масло лить в Geely Coolray?
-0W-20 с допуском VCC RBS0-2AE (API SP, ACEA C5). При температуре выше −30 °C допускается 5W-40 (API SN Plus), но в сильный мороз — только 0W-20.
+0W-20 с допуском VCC RBS0-2AE (API SP, ACEA C5). От −30 °C и теплее допускается 5W-40 (API SN Plus), а в мороз сильнее −30 °C — только 0W-20.
+
+### <span class="faq-ico" aria-hidden="true">🌡️</span> Можно ли лить 5W-40 летом или в жарком климате?
+Да. По руководству 5W-40 (API SN Plus) допускается при любой температуре от −30 °C и теплее, а Service Manual в жару советует более вязкое масло. Филиппинские дилеры Geely, где жарко круглый год, на ТО заливали 5W-40. Основное масло по руководству — 0W-20.
 
 ### <span class="faq-ico" aria-hidden="true">📅</span> Как часто менять масло в двигателе?
 Каждые 10 000 км или раз в 12 месяцев, что наступит раньше; первая замена — на ТО-0 (3 000 км).
@@ -251,7 +256,11 @@ _[К оглавлению](#оглавление)_
 
 **Источники**
 
-- [Service Manual Geely Coolray 2019](/assets/pdf/Service_Manual_2019.pdf): объёмы и жидкости, в том числе BASF G64 51:49 — стр. 1-17; проверка уровня масла и антифриза — стр. 1-12; DOT4 из закрытой ёмкости — стр. 1-8; момент сливной пробки — стр. 1-42 и 2-601; слив и заливка масла — разд. 2.9.7.1, стр. 2-600…2-601; замена фильтра — разд. 2.9.7.5, стр. 2-608…2-609; система охлаждения, MIN/MAX — стр. 2-547; слив и заливка антифриза — разд. 2.8.8.1, стр. 2-559…2-560; Super DOT4 — стр. 6-935; прокачка тормозов — разд. 6.4.4.1, стр. 6-968…6-969.
+- [Масла и жидкости на сайте Geely Россия](https://www.geely-motors.com/for-owners/liquid-oil/): для JLH-3G15TD — API SP, ACEA C5, SAE 0W-20, VCC RBS0-2AE; рекомендации Geely — Lopal, S-OIL, Gepcyn.
+- [Lopal 1 Advanced Fully Synthetic SP 0W-20 на сайте Lopal](https://lopal-oil.ru/catalog/motornye-masla-dlya-legkovykh-avtomobiley-i-lyegkikh-gruzovikov/motornoe-maslo-lopal-1-advanced-fully-synthetic-series-sp-0w-20-1057770924/): API SP, ACEA C5, Volvo VCC RBS0-2AE, артикул LPL36585.
+- Руководство по эксплуатации дорестайлингового Coolray: моторное масло 0W-20 или 5W-40 от −30 °C и теплее, в мороз сильнее −30 °C — только 0W-20 — стр. 268.
+- 5W-40 у дилеров на Филиппинах: [петиция владельцев](https://www.change.org/p/geely-philippines-clarification-for-the-recommended-oil-grade-during-pms-of-our-geely-coolray){:rel="nofollow noopener"}, 2020.
+- [Service Manual Geely Coolray 2019](/assets/pdf/Service_Manual_2019.pdf): объёмы и жидкости, в том числе Shell VCC RBS0-2AE 0W-20 и BASF G64 51:49 — стр. 1-17; в жару более вязкое масло — стр. 1-18; проверка уровня масла и антифриза — стр. 1-12; DOT4 из закрытой ёмкости — стр. 1-8; момент сливной пробки — стр. 1-42 и 2-601; слив и заливка масла — разд. 2.9.7.1, стр. 2-600…2-601; замена фильтра — разд. 2.9.7.5, стр. 2-608…2-609; система охлаждения, MIN/MAX — стр. 2-547; слив и заливка антифриза — разд. 2.8.8.1, стр. 2-559…2-560; Super DOT4 — стр. 6-935; прокачка тормозов — разд. 6.4.4.1, стр. 6-968…6-969.
 - [Техническое описание BASF Glysantin G64](https://glysantin.int.acid21.com/sites/default/files/2018-06/technisches_datenblatt_g64_eng.pdf) — тип PSi-OAT (органические кислоты, фосфаты, силикаты), смешивать с другими антифризами не рекомендуется.
 - Опыт владельцев: [обсуждение в чате](https://t.me/CoolRay_Android_Develop/462078) — годами ездят на АИ-92 без проблем; сколько масла лить — чат [1](https://t.me/CoolRay_Android_Develop/71060/444371), [2](https://t.me/CoolRay_Android_Develop/71060/444372), [3](https://t.me/CoolRay_Android_Develop/71060/444373); что льют дилеры — [1](https://t.me/CoolRay_Android_Develop/71060/442692), [2](https://t.me/CoolRay_Android_Develop/71060/447908), [Lopal или Лукойл на ТО-5](https://t.me/CoolRay_Android_Develop/60768/444307); антифриз G12+ — [1](https://t.me/CoolRay_Android_Develop/60768/453302), [дилер льёт российский](https://t.me/CoolRay_Android_Develop/71060/443449), [2](https://t.me/CoolRay_Android_Develop/71060/464754), [сколько вошло при замене](https://t.me/CoolRay_Android_Develop/71060/463887); тормозная жидкость — [литра хватает](https://t.me/CoolRay_Android_Develop/71060/453105), [марка не важна](https://t.me/CoolRay_Android_Develop/71060/455129), [2](https://t.me/CoolRay_Android_Develop/71060/455131).
 
