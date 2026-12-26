@@ -50,7 +50,7 @@
 месяцами держал старую карту в «Не получено»); обе указаны в `robots.txt`. `assets/pdf` из sitemap исключены
 (`defaults` в `_config.yml`). Старый адрес `/community/` — `community.html`: переадресация meta refresh +
 canonical на `/pages/community/`, `sitemap: false` (GitHub Pages не умеет 301). Так же `parts.html`:
-`/parts/` → `/pages/parts/` (Яндекс получал 404 на `/parts`).
+`/parts/` → `/pages/parts/` (Яндекс получал 404 на `/parts`); так же `carlinkit.html`: `/carlinkit/` → `/pages/carlinkit/` (404 в Яндексе 25.12.2026).
 
 Настройки в `_config.yml`:
 - `support:` — ссылки для кнопок «Поддержать» (`yoomoney`, `tbank`, `wallet`, `wallet_qr`, `wallet_coin`).
