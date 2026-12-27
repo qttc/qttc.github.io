@@ -2,7 +2,7 @@
 title: "Geely Coolray / Belgee X50 Wiki — прошивки, CarPlay, ТО и запчасти"
 layout: page
 permalink: /
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-27
 description: "Всё для владельцев Geely Coolray / Belgee X50, в том числе рестайлинга Coolray 2023–2025 (в Китае — Geely Binyue): где скачать прошивки и как сделать откат, приложения для головного устройства, CarPlay/Carlinkit, каталоги запчастей и инструкции по типовым проблемам."
 image: /assets/logo.png
 ---
@@ -55,6 +55,7 @@ image: /assets/logo.png
 - 🔹 [Сигнализация и автозапуск](/pages/alarm/) — штатная охрана, StarLine, Pandora, G-Link
 - 🔹 [Проблемы и решения](/pages/problems/) — типовые неисправности и что делать
   - [Значки на приборной панели](/pages/warning-lights/) — что означает каждая лампа
+  - [Стуки, скрипы и свист](/pages/noise/) — подвеска, свист у зеркала, стук под капотом
 - 🔹 [Поддержать проект](/pages/support/) — на чашку кофе и развитие сайта
 
 

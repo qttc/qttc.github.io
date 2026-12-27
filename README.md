@@ -35,6 +35,7 @@
 - [Сигнализация и автозапуск](https://qttc.github.io/pages/alarm/)
 - [Проблемы и решения](https://qttc.github.io/pages/problems/)
   - [Значки на приборной панели](https://qttc.github.io/pages/warning-lights/)
+  - [Стуки, скрипы и свист](https://qttc.github.io/pages/noise/)
 - [Поддержать проект](https://qttc.github.io/pages/support/) — ЮMoney и Telegram @walt
 - В подвале: [О сайте](https://qttc.github.io/pages/about/) (источники фактов и как они проверяются),
   [Политика конфиденциальности](https://qttc.github.io/pages/privacy/)
