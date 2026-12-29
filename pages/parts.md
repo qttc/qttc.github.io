@@ -2,7 +2,7 @@
 title: "Запчасти и масла Geely Coolray / Belgee X50: артикулы"
 layout: page
 permalink: /pages/parts/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-29
 description: "Запчасти Geely Coolray / Belgee X50: ТО и расходники, масло, коды краски, онлайн-каталоги запчастей и PDF-руководства по ремонту и электросхемам."
 image: /assets/parts.png
 ---
@@ -112,6 +112,8 @@ image: /assets/parts.png
 - [Каталог кодов запчастей](https://qttc.github.io/assets/pdf/catalog_parts.pdf)
 
 Руководство по ремонту содержит технические характеристики и информацию по диагностике и ремонту модели Geely Coolray
+
+→ [Схемы и руководства: ссылки сразу на нужную страницу](/pages/manuals/)
 
 - [Электрические схемы](https://qttc.github.io/assets/pdf/Принципиальные_электрические_схемы_GEELY_Coolray_SX11.pdf)
 - [Service Manual](https://qttc.github.io/assets/pdf/Service_Manual_2019.pdf)

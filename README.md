@@ -29,6 +29,7 @@
   - [Ключ](https://qttc.github.io/pages/key/)
   - [Коробка 7DCT](https://qttc.github.io/pages/dct/)
   - [Предохранители](https://qttc.github.io/pages/fuses/)
+  - [Схемы и руководства](https://qttc.github.io/pages/manuals/)
   - [Масло и жидкости](https://qttc.github.io/pages/oil/)
   - [Коды краски](https://qttc.github.io/pages/paint-codes/)
 - [Coolray зимой](https://qttc.github.io/pages/winter/)
