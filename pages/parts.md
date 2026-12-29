@@ -101,8 +101,7 @@ image: /assets/parts.png
 - [gettzap](https://gettzap.ru/)
 
 ### Онлайн каталог запчастей
-- [https://acat.online](https://acat.online/catalogs/CARS_FOREIGN/GEELY/60751/null)
-- [https://hot-parts.ru](https://hot-parts.ru/catalog/19204/)
+- [https://acat.online](https://acat.online/catalogs/CARS_FOREIGN/GEELY/60751/null) — нужна регистрация
 - [китайавто.рус](https://китайавто.рус/catalog/geely/87de53f0cf06ed651237f5c28aa9a774)
 
 ------
