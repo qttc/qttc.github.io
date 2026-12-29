@@ -38,16 +38,18 @@ image: /assets/to/timing-belt-parts.png
 
 | Деталь | Артикул Geely |
 | --- | --- |
-| Ремень ГРМ | 1046023700 (номер Volvo — 32208173) |
+| Ремень ГРМ | 1046023700 (он же 32208173) |
 | Натяжитель | 1046532000 (встречается и 1046023400) |
 | Обводной ролик | 1046023600 |
 | Ремень помпы | 1066023100 |
-| Приводной ремень | 1073006900 |
+| Приводной ремень | 1073006900 (размер 6PK1252) |
 | Натяжитель приводного ремня | 1073007100 |
 
 ![Детали привода ГРМ Geely Coolray JLH-3G15TD: ремень, натяжитель, обводной ролик, кожух, шкив, приводной ремень](/assets/to/timing-belt-parts.png){: width="988" height="884" loading="lazy"}
 
 _4 — натяжитель, 5 — ремень ГРМ, 6 — обводной ролик, 1 и 2 — натяжитель и приводной ремень. Схема из руководства по двигателю Geely._
+
+**Перед покупкой** сравните приводной ремень со старым: одному владельцу под этим номером пришёл ремень вдвое длиннее, и он поставил 6PK1250.
 
 **Аналоги.** Подходят комплекты Contitech **CT1221K1** (ремень и два ролика) и Gates **K0120529**. Подделывают и их, и оригинал: у одного владельца поддельный Gates порвался, не пройдя 10 тыс. км, и загнуло шесть клапанов. Проверяйте продавца, а номера сверяйте по VIN.
 
@@ -113,6 +115,7 @@ _[К оглавлению](#оглавление)_
 - Обрывы: [43](https://t.me/CoolRay_Android_Develop/261327), [62, со слов знакомого](https://t.me/CoolRay_Android_Develop/456079), [70, Belgee X50](https://t.me/CoolRay_Android_Develop/378420), [73](https://t.me/CoolRay_Android_Develop/452609), [77, машина в сервисе](https://t.me/CoolRay_Android_Develop/450285), [три на 101](https://t.me/CoolRay_Android_Develop/450311), [108](https://t.me/CoolRay_Android_Develop/456132), [130 тыс. км](https://t.me/CoolRay_Android_Develop/452724). Целые: [100](https://t.me/CoolRay_Android_Develop/402226), [101](https://t.me/CoolRay_Android_Develop/463693), [103, Atlas с таким же мотором](https://t.me/CoolRay_Android_Develop/358484), [123](https://t.me/CoolRay_Android_Develop/450315). [Возраст важнее пробега](https://t.me/CoolRay_Android_Develop/458009).
 - Клапаны: [загнуло шесть](https://t.me/CoolRay_Android_Develop/456116), [замена головок](https://t.me/CoolRay_Android_Develop/451767), [мотор с разборки](https://t.me/CoolRay_Android_Develop/196012); [уцелели на 130 тыс.](https://t.me/CoolRay_Android_Develop/452765), [уцелели](https://t.me/CoolRay_Android_Develop/439914). Помпа: [где стоит](https://t.me/CoolRay_Android_Develop/450339).
 - Артикулы: [PDF-каталог запчастей](/assets/pdf/catalog_parts.pdf), стр. 10, 12–14; каталог китайавто.рус для Coolray 1.5T — [ГРМ](https://китайавто.рус/catalog/geely/87de53f0cf06ed651237f5c28aa9a774/4b75bb39a1d9e920a6447203e4372874/8af1d02ef1259e4d4acb876a58f29f95), [приводной ремень](https://китайавто.рус/catalog/geely/87de53f0cf06ed651237f5c28aa9a774/4b75bb39a1d9e920a6447203e4372874/bac991f0ba170cb15f737abec6265c32), [ремень помпы](https://китайавто.рус/catalog/geely/87de53f0cf06ed651237f5c28aa9a774/3ea359565c50ef6982ecd8005825ba0e/42bdde84cb35cc3a90eea87d0c6e0d25).
+- Те же номера в отчётах на Drive2: [Coolray 2020](https://www.drive2.ru/l/653849604420293029/), [Coolray 2023, не подошёл приводной ремень](https://www.drive2.ru/l/664010741128381350/), [Coolray 2023, ремень 32208173](https://www.drive2.ru/l/694805587921209852/), [Atlas Pro, натяжитель 1046023400](https://www.drive2.ru/l/674524821068990574/), [Belgee X50, список для ТО](https://www.drive2.ru/l/687687624520904258/).
 - Аналоги: [Contitech, ошибка на зуб](https://t.me/CoolRay_Android_Develop/450386), [номер Gates](https://t.me/CoolRay_Android_Develop/447304), [обрыв поддельного Gates](https://t.me/CoolRay_Android_Develop/358578), [подделки в коробках Geely](https://t.me/CoolRay_Android_Develop/446567); состав CT1221K1 — [kitzap.ru](https://kitzap.ru/spares/geely/geely_coolray/komplekt_grm_remen_roliki_firma_contitechCT1221K1/).
 - Без фиксаторов: [поставили метки маркером](https://t.me/CoolRay_Android_Develop/425157); отказы сервисов: [1](https://t.me/CoolRay_Android_Develop/260616), [2](https://t.me/CoolRay_Android_Develop/460248).
 - Цены: [комплекты и работа](https://t.me/CoolRay_Android_Develop/460567), [комплекты](https://t.me/CoolRay_Android_Develop/462291), [работа 20 000 ₽](https://t.me/CoolRay_Android_Develop/462255), [чек за ТО-10](https://t.me/CoolRay_Android_Develop/468566), [дилер](https://t.me/CoolRay_Android_Develop/460516), [дилер, работа и комплект](https://t.me/CoolRay_Android_Develop/460255), [60 000 ₽](https://t.me/CoolRay_Android_Develop/461808).
