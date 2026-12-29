@@ -4,7 +4,7 @@ layout: page
 permalink: /pages/noise/
 parent: /pages/problems/
 crumb: "Стуки, скрипы и свист"
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 description: "Откуда посторонний звук в Geely Coolray и Belgee X50 и как его убрать: свист на скорости у левого зеркала, стук и скрип в подвеске, стойки и втулки стабилизатора, стук под капотом, скрип люка."
 image: /assets/problems/mirror-whistle.jpg
 ---
@@ -31,7 +31,7 @@ image: /assets/problems/mirror-whistle.jpg
 
 **Причина:** воздух проходит через отверстия в двери под треугольной накладкой с динамиком-пищалкой — там крепится зеркало. Чаще всего дует вокруг чёрного пластикового штырька.
 
-**Как проверить:** на ровной пустой дороге слегка прижмите накладку рукой. Если звук меняется, причина здесь.
+**Как проверить:** временно заклейте щели под накладкой бумажным скотчем и проедьте с той же скоростью. Стало тише — причина здесь. У одного владельца звук менялся и просто от нажатия на накладку.
 
 **Быстрое решение — зеркало не снимать:**
 
@@ -42,14 +42,14 @@ image: /assets/problems/mirror-whistle.jpg
 
 ![Дверь Geely Coolray без накладки динамика: слева обведён штырёк, вокруг которого дует, справа — отверстие в двери под снятым зеркалом](/assets/problems/mirror-whistle.jpg){: width="1216" height="800" loading="lazy"}
 
-_Слева — вид из салона без накладки, справа — зеркало снято. Фото: [чат](https://t.me/CoolRay_Android_Develop/171661)._
+_Слева — вид из салона без накладки, справа — зеркало снято. Фото из чата: [слева](https://t.me/CoolRay_Android_Develop/171661), [справа](https://t.me/CoolRay_Android_Develop/146372)._
 
 **Если не помогло:** отсоедините разъёмы, открутите три гайки и снимите зеркало. Заклейте прямоугольное отверстие в металле двери (фото справа), а на основание зеркала наклейте шайбу из вспененной ленты вокруг штырька.
 
 Свист может вернуться: у одного владельца он появился снова через 3000&nbsp;км и пропал, когда все щели обильно промазали герметиком.
 
 **Другие места, где находили свист или шум:**
-- такой же узел справа;
+- такой же узел справа ([чат](https://t.me/CoolRay_Android_Develop/404377));
 - зеркало или его резинка после снятия стоят неровно;
 - крышечка снизу зеркала;
 - выпавшая клипса внизу левого переднего подкрылка — шум от 80&nbsp;км/ч;
@@ -142,7 +142,7 @@ _[К оглавлению](#оглавление)_
 - Стук и скрип в подвеске: Service Manual Geely Coolray 2019 (раздел 4 «Подвеска») — порядок поиска шума, моменты затяжки, сход-развал, запотевание амортизаторов; отчёты на Drive2, Drom и Авто.ру.
 - Уход за люком: [отчёт на Drive2](https://www.drive2.ru/l/643905621258679023/).
 - Опыт владельцев из Telegram-чата:
-  - свист у зеркала: [где дует](https://t.me/CoolRay_Android_Develop/170472), [как заклеить](https://t.me/CoolRay_Android_Develop/171672), [проверка на ходу](https://t.me/CoolRay_Android_Develop/171676), [помогло 1](https://t.me/CoolRay_Android_Develop/146339), [помогло 2](https://t.me/CoolRay_Android_Develop/368919), [подкрылок](https://t.me/CoolRay_Android_Develop/310200), [крышечка зеркала](https://t.me/CoolRay_Android_Develop/310192), [резинка зеркала](https://t.me/CoolRay_Android_Develop/333514), [уплотнитель стекла](https://t.me/CoolRay_Android_Develop/115650);
+  - свист у зеркала: [с какой скорости](https://t.me/CoolRay_Android_Develop/85260), [где дует](https://t.me/CoolRay_Android_Develop/170472), [как заклеить](https://t.me/CoolRay_Android_Develop/171672), [проверка на ходу](https://t.me/CoolRay_Android_Develop/171676), [помогло 1](https://t.me/CoolRay_Android_Develop/146339), [помогло 2](https://t.me/CoolRay_Android_Develop/368919), [подкрылок](https://t.me/CoolRay_Android_Develop/310200), [крышечка зеркала](https://t.me/CoolRay_Android_Develop/310192), [резинка зеркала](https://t.me/CoolRay_Android_Develop/333514), [уплотнитель стекла](https://t.me/CoolRay_Android_Develop/115650);
   - втулки стабилизатора, проверка мыльным раствором и поведение при крене: [1](https://t.me/CoolRay_Android_Develop/60768/441585), [2](https://t.me/CoolRay_Android_Develop/71060/445925), [3](https://t.me/CoolRay_Android_Develop/71060/453754);
   - стойки стабилизатора, проверка рукой при повороте руля: [1](https://t.me/CoolRay_Android_Develop/60768/446222), [2](https://t.me/CoolRay_Android_Develop/71060/459227);
   - скрип левого сайлентблока переднего рычага: [обсуждение](https://t.me/CoolRay_Android_Develop/71060/458925);
