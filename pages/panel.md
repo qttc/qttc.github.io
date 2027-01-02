@@ -17,7 +17,7 @@ image: /assets/panel/home.jpg
 
 ⚠️ **Только для старой магнитолы** на Android 4.3 (дорестайлинг). Подходит любая версия прошивки, заводская или [Community](/pages/community/). ES Проводник и root не нужны.
 
-📦 **Версия 1.0.242** от 2 января 2027: [установка](https://t.me/CoolRay_Android_Develop/60762/472997) · [удаление](https://t.me/CoolRay_Android_Develop/60762/472832) · [PDF с картинками](https://t.me/CoolRay_Android_Develop/60762/472831)
+📦 **Последняя версия:** [установка](https://github.com/qttc/qttc.github.io/releases/latest/download/coolray-panel-usb.zip) · [удаление](https://github.com/qttc/qttc.github.io/releases/latest/download/coolray-panel-remove.zip) · [что нового](https://github.com/qttc/qttc.github.io/releases/latest) · [PDF с картинками](https://t.me/CoolRay_Android_Develop/60762/472831)
 
 ![Экран Geely Coolray с Coolray Panel: вверху запас хода, напряжение аккумулятора и температура охлаждающей жидкости, внизу климат, кнопки подогревов и приложений](/assets/panel/home.jpg){: width="1280" height="480" loading="lazy"}
 
@@ -45,7 +45,7 @@ _[К оглавлению](#оглавление)_
 
 ## Как установить и обновить
 
-1. Распакуйте [архив установки](https://t.me/CoolRay_Android_Develop/60762/472997) в корень пустой флешки FAT32 ([как подготовить](/pages/usb/)). Других пакетов на ней быть не должно.
+1. Распакуйте [архив установки](https://github.com/qttc/qttc.github.io/releases/latest/download/coolray-panel-usb.zip) в корень пустой флешки FAT32 ([как подготовить](/pages/usb/)). Других пакетов на ней быть не должно.
 2. При выключенной машине вставьте флешку в любой USB-порт и включите зажигание.
 3. Примерно через минуту вверху появится «СТАВЛЮ ПАНЕЛЬ» или «ОБНОВЛЯЮ ПАНЕЛЬ». Флешку не вынимайте.
 4. После отсчёта магнитола перезагрузится сама. Флешку можно вынуть.
@@ -94,7 +94,7 @@ _[К оглавлению](#оглавление)_
 
 ## Как удалить
 
-1. Распакуйте [архив удаления](https://t.me/CoolRay_Android_Develop/60762/472832) `coolray-panel-remove.zip` в корень пустой флешки.
+1. Распакуйте [архив удаления](https://github.com/qttc/qttc.github.io/releases/latest/download/coolray-panel-remove.zip) в корень пустой флешки.
 2. При выключенной машине вставьте флешку и включите зажигание.
 3. Дождитесь надписи «ПАНЕЛЬ УДАЛЕНА» и выньте флешку.
 4. Выключите машину, подождите, пока погаснет экран, и включите снова. Останутся только заводские панели.
