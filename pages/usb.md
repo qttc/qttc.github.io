@@ -3,7 +3,7 @@ title: "Как подготовить флешку для ГУ Geely Coolray / B
 layout: page
 permalink: /pages/usb/
 car: дорестайлинг
-last_modified_at: 2026-11-15
+last_modified_at: 2027-01-02
 parent: /pages/community/
 crumb: "Флешка для ГУ"
 faq: true
@@ -13,7 +13,7 @@ image: /assets/logo.png
 
 # Как подготовить флешку для ГУ
 
-Все пакеты для старого ГУ на Android 4.3 ставятся одинаково: архив распаковывают на флешку, флешку вставляют в машину, магнитола сама запускает скрипт. Правила ниже общие для [Community](/pages/community/), [отката и Last Chance](/pages/rollback/), [coorlay](/pages/carplay-no-dongle/) и [беспроводного Android Auto](/pages/wireless-android-auto/).
+Все пакеты для старого ГУ на Android 4.3 ставятся одинаково: архив распаковывают на флешку, флешку вставляют в машину, магнитола сама запускает скрипт. Правила ниже общие для [Community](/pages/community/), [отката и Last Chance](/pages/rollback/), [coorlay](/pages/carplay-no-dongle/), [беспроводного Android Auto](/pages/wireless-android-auto/) и [Coolray Panel](/pages/panel/).
 
 <nav class="toc" id="оглавление" markdown="1">
 ## Оглавление

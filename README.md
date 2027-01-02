@@ -13,6 +13,7 @@
   - [Вернуть заводскую прошивку](https://qttc.github.io/pages/rollback/) — откат, Last Chance при бутлупе
   - [Флешка для ГУ](https://qttc.github.io/pages/usb/) — FAT32, MBR, до 8 ГБ
 - [Приложения для ГУ](https://qttc.github.io/pages/apps/)
+  - [Coolray Panel](https://qttc.github.io/pages/panel/) — своя панель и шторка для старого ГУ
   - [Стрелки навигации на приборке](https://qttc.github.io/pages/cluster-navigation/)
   - [Беспроводной Android Auto (OH Coolray, 5 ГГц)](https://qttc.github.io/pages/wireless-android-auto/)
 - [CarPlay / Carlinkit](https://qttc.github.io/pages/carlinkit/)
