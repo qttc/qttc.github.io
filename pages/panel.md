@@ -17,7 +17,8 @@ panel:
   remove: https://t.me/CoolRay_Android_Develop/60762/472832
   pdf: https://t.me/CoolRay_Android_Develop/60762/472831
 # Версия панели на скриншотах (assets/panel/<имя>.jpg), на странице не выводится.
-# Вид изменился — переснять и поменять версию. Исходники: new-panel/work/presentation/crop
+# Вид изменился — переснять и поменять версию. Исходники: new-panel/work/presentation/crop.
+# На вкладках «Инфо» и «Машина» закрасить версию в нижней строке.
 screens:
   home: "1.0.216"          # нет кнопки «Назад», она с 1.0.242
   shade-info: "1.0.207"
