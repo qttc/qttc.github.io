@@ -17,7 +17,8 @@ image: /assets/panel/home.jpg
 
 ⚠️ **Только для старой магнитолы** на Android 4.3 (дорестайлинг). Подходит любая версия прошивки, заводская или [Community](/pages/community/). ES Проводник и root не нужны.
 
-📦 **Версия 1.0.242** от 2 января 2027: [установка](https://t.me/CoolRay_Android_Develop/60762/472997) · [удаление](https://t.me/CoolRay_Android_Develop/60762/472832) · [PDF с картинками](https://t.me/CoolRay_Android_Develop/60762/472831)
+📦 **Версия 1.0.242** от 2 января 2027  
+[Установка](https://t.me/CoolRay_Android_Develop/60762/472997) · [Удаление](https://t.me/CoolRay_Android_Develop/60762/472832) · [PDF](https://t.me/CoolRay_Android_Develop/60762/472831)
 
 ![Экран Geely Coolray с Coolray Panel: вверху запас хода, напряжение аккумулятора и температура охлаждающей жидкости, внизу климат, кнопки подогревов и приложений](/assets/panel/home.jpg){: width="1280" height="480" loading="lazy"}
 
